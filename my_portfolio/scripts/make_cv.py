@@ -129,16 +129,23 @@ ROLES = [
       "Copilot, and Gemini, with cross-OS SHA lockfiles, SkillHub CLI, rootless Docker images, and 202 "
       "pytest/CodeQL/Gitleaks CI gates.",
       "Engineered "
-      f"{L('https://github.com/Mr-Nobody-Anonymous/ultrone', 'Ultrone')} and "
+      f"{L('https://github.com/Mr-Nobody-Anonymous/ouroboros', 'Ouroboros')} (recursive self-fine-tuning &amp; "
+      f"weight-space adaptation engine), {L('https://github.com/Mr-Nobody-Anonymous/ultrone', 'Ultrone')}, and "
       f"{L('https://github.com/Mr-Nobody-Anonymous/EVOLYX', 'EVOLYX')}, autonomous AI research platforms "
       "combining deterministic state-machine execution, sandboxed tool-calling, runtime memory, and gated "
       "LoRA/DPO fine-tuning with FastAPI and Vite/React.",
       "Built "
       f"{L('https://github.com/Mr-Nobody-Anonymous/Orion', 'Orion')} (quantitative financial intelligence "
       f"&amp; institutional security framework), {L('https://github.com/Mr-Nobody-Anonymous/mirror', 'Project MIRROR')} "
-      "(fault-injection &amp; multi-armed bandit crash simulator for AI agents), and "
+      "(fault-injection &amp; multi-armed bandit crash simulator for AI agents), "
       f"{L('https://github.com/Mr-Nobody-Anonymous/phantom', 'Project PHANTOM')} (causal failure "
-      "minimization for Raft microservices)."]),
+      f"minimization for Raft microservices), and {L('https://github.com/Mr-Nobody-Anonymous/PvsNP', 'PvsNP')} "
+      "(Lean 4 formalization &amp; complexity experiments)."]),
+
+    ("Penetration Tester (Self-Employed), <i>Upwork</i>",
+     "12/2025 – Present",
+     ["Conducted authorized penetration testing, malware analysis, and network security implementation "
+      "engagements across web applications, Linux/network perimeters, and API surfaces."]),
 
     ("Cybersecurity Engineer (Cohort CTC-912-26), <i>INSA 5th Cyber Talent Summer Camp</i>",
      "08/2026 – Present",
@@ -208,7 +215,7 @@ SKILLS = [
      "Kali Linux, Burp Suite, Nmap, Wireshark, Metasploit, OWASP Top 10, STRIDE Threat Modeling, Packet "
      "Dissection, SARIF/CVE Correlation, CodeQL, Gitleaks, Prompt Injection Defense"),
     ("Programming Languages",
-     "Python (AsyncIO, FastAPI, PyTorch, OpenCV), TypeScript, JavaScript, C, C++, C#, Go, Rust, Java (Android), "
+     "Python (AsyncIO, FastAPI, PyTorch, OpenCV), TypeScript, JavaScript, C, C++, C#, Go, Rust, Lean 4, Java (Android), "
      "x86 Assembly, Bash / Shell, PowerShell, SQL, PHP, HTML5 / CSS3"),
     ("AI &amp; Autonomous Agents",
      "Agentic State Machines, Swarm Intelligence, Multi-Agent Orchestration, YOLO Computer Vision, LoRA &amp; "
@@ -249,6 +256,13 @@ PROJECTS = [
     (L(f"{GH}/ultrone", "Ultrone") + " &amp; " + L(f"{GH}/EVOLYX", "EVOLYX"), "Python, FastAPI, LoRA",
      "Self-evolving swarm intelligence runtime (Ultrone) and continual AI research platform with runtime "
      "memory and gated LoRA/DPO fine-tuning (EVOLYX)."),
+    (L(f"{GH}/ouroboros", "Ouroboros") + " &amp; " + L(f"{GH}/PvsNP", "PvsNP"), "Python, Lean 4",
+     "Autonomous recursive self-fine-tuning &amp; weight-space adaptation engine (Ouroboros); P vs NP "
+     "complexity experiments and Lean 4 formalization (PvsNP)."),
+    (L(f"{GH}/telomerase-allosteric-switch", "Bio &amp; Therapeutics") + " &amp; " + L(f"{GH}/router-config-xray", "Net Sec"),
+     "Python, CompBio",
+     "Computational allosteric-switch &amp; polymer therapeutics modeling (telomerase, oxalate nephropathy) "
+     "and router-config Xray security auditing."),
     (L(f"{GH}/Orion", "Orion") + " &amp; " + L(f"{GH}/plaq-os", "Plaq OS"), "Python, Quant &amp; Quantum",
      "Autonomous financial intelligence and institutional security brain (Orion); fault-tolerant quantum "
      "resource optimizer and execution planner (Plaq OS)."),
@@ -294,6 +308,13 @@ story += bullets([
     "Practitioner (Cohort CTC-912-26); pursuing PNPT, PAPA (Practical AI Pentest Associate), PJPT, and PSAA "
     f"tracks; Active on {L('https://tryhackme.com/p/Mr.nobody.', 'TryHackMe (Mr.nobody.)')} &amp; "
     f"{L('https://app.hackthebox.com/users/2355243', 'HackTheBox (#2355243)')}.",
+    f"<b>Verified Certifications (2026 — {L('https://www.linkedin.com/in/beamlak-sintayehu-a47b4b281/details/certifications/', 'LinkedIn')}, "
+    f"{L('https://profile.edx.org/u/mr_959', 'edX')})</b>: "
+    f"Anthropic Claude Academy ({L('https://academy.claude.com/verify/1bee622df7ba6b1c62c37efc304ab429', 'Claude Code 101')}, "
+    f"{L('https://academy.claude.com/verify/7fad98f6f41c208e1639f36f57691fcf', 'Claude 101')}); "
+    "IBM/edX (AI for Everyone, Intro to Generative AI, Intro to Prompt Engineering, Python Basics for Data Science, "
+    "Cybersecurity Basics, Beginners Guide to Cybersecurity, Hardware &amp; OS, Technical Support Basics); "
+    "HarvardX/NYIF (Exercising Leadership, Remote Work Revolution, Reporting Firm Resources).",
 ])
 
 

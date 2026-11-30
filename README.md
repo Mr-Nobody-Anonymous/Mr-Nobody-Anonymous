@@ -427,9 +427,21 @@ Every icon is a link — click any logo to open the official site, docs or downl
 
 | Credential | Issuer | Year | Verify |
 | :-- | :-- | :-- | :-- |
-| **AI for Everyone: Master the Basics** (`AI0101EN`) | IBM · edX | 2026 | [Certificate](https://courses.edx.org/certificates/6b8b1db8d70b42738296a7ebf0658e58) |
 | **Claude Code 101** — completion badge | Claude Academy · Anthropic | 2026 | [Badge](https://academy.claude.com/verify/1bee622df7ba6b1c62c37efc304ab429) |
-| **Full certification list** | LinkedIn | — | [View credentials](https://www.linkedin.com/in/beamlak-sintayehu-a47b4b281/details/certifications/) |
+| **Claude 101** — completion badge | Claude Academy · Anthropic | 2026 | [Badge](https://academy.claude.com/verify/7fad98f6f41c208e1639f36f57691fcf) |
+| **Introduction to Generative AI** | AI · edX | 2026 | [Certificate](https://courses.edx.org/certificates/3444672a430a4b439840c9d8359285d2) |
+| **Hardware and Operating Systems** | IBM · edX | 2026 | [Certificate](https://courses.edx.org/certificates/23a1e1b1830349e183d58a72a0535aa4) |
+| **Beginners Guide to Cybersecurity** | IBM · edX | 2026 | [Certificate](https://courses.edx.org/certificates/dc8bfd66f001450dbd9a81827aca18a9) |
+| **Introduction to Prompt Engineering** | IBM · edX | 2026 | [Certificate](https://courses.edx.org/certificates/7b89e7f2d63741f19e5201a4847e3c6e) |
+| **Cybersecurity Basics** | IBM · edX | 2026 | [Certificate](https://courses.edx.org/certificates/7bc180624e2643098e4ad6b3a4c6b6bc) |
+| **Python Basics for Data Science** | IBM · edX | 2026 | [Certificate](https://courses.edx.org/certificates/28dafd0a3786468db4eaee39767aa777) |
+| **AI for Everyone: Master the Basics** (`AI0101EN`) | IBM · edX | 2026 | [Certificate](https://courses.edx.org/certificates/6b8b1db8d70b42738296a7ebf0658e58) |
+| **Introduction to Generative AI** | IBM · edX | 2026 | [Certificate](https://courses.edx.org/certificates/4d8d9060f0324df4a1be2f705b619524) |
+| **Technical Support Basics for Everyone** | IBM · edX | 2026 | [Certificate](https://courses.edx.org/certificates/55d9db6614a4472f806dc1e22b2df562) |
+| **Exercising Leadership: Foundational Principles** | HarvardX · edX | 2026 | [Certificate](https://courses.edx.org/certificates/f74d97cc9e734d4b8bfd4c8a7f2f298f) |
+| **Remote Work Revolution for Everyone** | HarvardX · edX | 2026 | [Certificate](https://courses.edx.org/certificates/9e2676c5afed4a22b71fb630c5eb1521) |
+| **Reporting Firm Resources, Obligations and Performance** | NYIF · edX | 2026 | [Certificate](https://courses.edx.org/certificates/17d9a587a06740b6801cb2f134ac2ef3) |
+| **Full certification list (18+ credentials & badges)** | LinkedIn | — | [View credentials](https://www.linkedin.com/in/beamlak-sintayehu-a47b4b281/details/certifications/) |
 
 ### Hands-on practice
 
