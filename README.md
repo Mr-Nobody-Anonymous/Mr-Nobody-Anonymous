@@ -348,7 +348,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://github.com/mandiant/flare-floss" title="FLOSS"><img src="https://img.shields.io/badge/FLOSS-b23a3a?style=flat-square&labelColor=0e1116" alt="FLOSS" /></a>
   <a href="https://x64dbg.com/" title="x64dbg"><img src="https://img.shields.io/badge/x64dbg-c96f3f?style=flat-square&labelColor=0e1116" alt="x64dbg" /></a>
   <a href="https://github.com/dnSpy/dnSpy" title="dnSpy"><img src="https://img.shields.io/badge/dnSpy-7b3fa0?style=flat-square&labelColor=0e1116" alt="dnSpy" /></a>
-  <a href="https://ghidra-sre.org/" title="Ghidra"><img src="https://ghidra-sre.org/images/GHIDRA_1.png" height="40" alt="Ghidra" /></a>
+  <a href="https://ghidra-sre.org/" title="Ghidra"><img src="https://raw.githubusercontent.com/NationalSecurityAgency/ghidra/master/Ghidra/Framework/Gui/src/main/resources/images/GhidraIcon64.png" height="40" alt="Ghidra" /></a>
   <a href="https://rada.re/" title="Radare2"><img src="https://img.shields.io/badge/Radare2-3b3b3b?style=flat-square&labelColor=0e1116" alt="Radare2" /></a>
   <a href="https://hex-rays.com/ida-free" title="IDA Free"><img src="https://www.google.com/s2/favicons?domain=hex-rays.com&sz=64" height="40" alt="IDA Free" /></a>
   <a href="https://github.com/hasherezade/pe-bear" title="PE-bear"><img src="https://img.shields.io/badge/PE--bear-4a7c59?style=flat-square&labelColor=0e1116" alt="PE-bear" /></a>
@@ -451,8 +451,6 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <img src="https://img.shields.io/badge/Lab%20status-Active%20practitioner-e9a268?style=flat-square&labelColor=0e1116&logo=gnubash&logoColor=e9a268" alt="Lab status: active practitioner" />
   <img src="https://img.shields.io/badge/CTF%20focus-Web%20%C2%B7%20Recon%20%C2%B7%20Crypto-8a8f96?style=flat-square&labelColor=0e1116&logo=target&logoColor=e9a268" alt="CTF focus: web, recon, crypto" />
 </p>
-
-> Every assessment, lab and report is performed with explicit authorisation. No exceptions.
 
 <a id="stats"></a>
 
