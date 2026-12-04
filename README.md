@@ -118,7 +118,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://www.gnu.org/software/bash/" title="Bash"><img src="https://skillicons.dev/icons?i=bash" height="40" alt="Bash" /></a>
   <a href="https://developer.mozilla.org/docs/Web/HTML" title="HTML5"><img src="https://skillicons.dev/icons?i=html" height="40" alt="HTML5" /></a>
   <a href="https://developer.mozilla.org/docs/Web/CSS" title="CSS3"><img src="https://skillicons.dev/icons?i=css" height="40" alt="CSS3" /></a>
-  <a href="https://www.postgresql.org/docs/" title="SQL"><img src="https://img.shields.io/badge/SQL-336791?style=flat-square&labelColor=0e1116" alt="SQL" /></a>
+  <a href="https://www.postgresql.org/docs/" title="SQL"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg" height="40" alt="SQL" /></a>
   <a href="https://www.r-project.org/" title="R"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" height="40" alt="R" /></a>
   <a href="https://www.mathworks.com/products/matlab.html" title="MATLAB"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" height="40" alt="MATLAB" /></a>
   <a href="https://developer.apple.com/documentation/objectivec" title="Objective-C"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/objectivec/objectivec-plain.svg" height="40" alt="Objective-C" /></a>
@@ -154,8 +154,8 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://fastapi.tiangolo.com/" title="FastAPI"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="FastAPI" /></a>
   <a href="https://graphql.org/" title="GraphQL"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" height="40" alt="GraphQL" /></a>
   <a href="https://socket.io/" title="Socket.IO"><img src="https://cdn.simpleicons.org/socketdotio/ede8df" height="40" alt="Socket.IO" /></a>
-  <a href="https://trpc.io/" title="tRPC"><img src="https://img.shields.io/badge/tRPC-2596be?style=flat-square&labelColor=0e1116&logo=trpc&logoColor=ede8df" alt="tRPC" /></a>
-  <a href="https://htmx.org/" title="htmx"><img src="https://img.shields.io/badge/htmx-3366cc?style=flat-square&labelColor=0e1116" alt="htmx" /></a>
+  <a href="https://trpc.io/" title="tRPC"><img src="https://cdn.simpleicons.org/trpc/2596be" height="40" alt="tRPC" /></a>
+  <a href="https://htmx.org/" title="htmx"><img src="https://cdn.simpleicons.org/htmx/3366cc" height="40" alt="htmx" /></a>
 </p>
 
 ### Databases
@@ -178,11 +178,11 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://www.oracle.com/database/" title="Oracle"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="40" alt="Oracle" /></a>
   <a href="https://www.influxdata.com/" title="InfluxDB"><img src="https://cdn.simpleicons.org/influxdb/22adf6" height="40" alt="InfluxDB" /></a>
   <a href="https://memcached.org/" title="Memcached"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/memcached/memcached-original.svg" height="40" alt="Memcached" /></a>
-  <a href="https://neo4j.com/" title="Neo4j"><img src="https://img.shields.io/badge/Neo4j-018bff?style=flat-square&labelColor=0e1116&logo=neo4j&logoColor=ede8df" alt="Neo4j" /></a>
-  <a href="https://duckdb.org/" title="DuckDB"><img src="https://img.shields.io/badge/DuckDB-fff000?style=flat-square&labelColor=0e1116&logo=duckdb&logoColor=fff000" alt="DuckDB" /></a>
-  <a href="https://clickhouse.com/" title="ClickHouse"><img src="https://img.shields.io/badge/ClickHouse-ffcc01?style=flat-square&labelColor=0e1116&logo=clickhouse&logoColor=ffcc01" alt="ClickHouse" /></a>
-  <a href="https://aws.amazon.com/dynamodb/" title="DynamoDB"><img src="https://img.shields.io/badge/DynamoDB-4053d6?style=flat-square&labelColor=0e1116&logo=amazondynamodb&logoColor=ede8df" alt="DynamoDB" /></a>
-  <a href="https://www.mongodb.com/products/platform/atlas-database" title="MongoDB Atlas"><img src="https://img.shields.io/badge/Atlas-47a248?style=flat-square&labelColor=0e1116&logo=mongodb&logoColor=ede8df" alt="MongoDB Atlas" /></a>
+  <a href="https://neo4j.com/" title="Neo4j"><img src="https://cdn.simpleicons.org/neo4j/018bff" height="40" alt="Neo4j" /></a>
+  <a href="https://duckdb.org/" title="DuckDB"><img src="https://cdn.simpleicons.org/duckdb/fff000" height="40" alt="DuckDB" /></a>
+  <a href="https://clickhouse.com/" title="ClickHouse"><img src="https://cdn.simpleicons.org/clickhouse/ffcc01" height="40" alt="ClickHouse" /></a>
+  <a href="https://aws.amazon.com/dynamodb/" title="DynamoDB"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dynamodb/dynamodb-original.svg" height="40" alt="DynamoDB" /></a>
+  <a href="https://www.mongodb.com/products/platform/atlas-database" title="MongoDB Atlas"><img src="https://cdn.simpleicons.org/mongodb/00ed64" height="40" alt="MongoDB Atlas" /></a>
 </p>
 
 ### Data Science & Machine Learning
@@ -199,19 +199,19 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://jupyter.org/" title="Jupyter"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="Jupyter" /></a>
   <a href="https://huggingface.co/" title="Hugging Face"><img src="https://cdn.simpleicons.org/huggingface/ffd21e" height="40" alt="Hugging Face" /></a>
   <a href="https://www.anaconda.com/" title="Conda"><img src="https://skillicons.dev/icons?i=anaconda" height="40" alt="Conda" /></a>
-  <a href="https://scipy.org/" title="SciPy"><img src="https://img.shields.io/badge/SciPy-8caae6?style=flat-square&labelColor=0e1116&logo=scipy&logoColor=8caae6" alt="SciPy" /></a>
-  <a href="https://seaborn.pydata.org/" title="Seaborn"><img src="https://img.shields.io/badge/Seaborn-4c72b0?style=flat-square&labelColor=0e1116" alt="Seaborn" /></a>
-  <a href="https://plotly.com/python/" title="Plotly"><img src="https://img.shields.io/badge/Plotly-3f4f75?style=flat-square&labelColor=0e1116&logo=plotly&logoColor=ede8df" alt="Plotly" /></a>
-  <a href="https://spark.apache.org/" title="Apache Spark"><img src="https://img.shields.io/badge/Apache_Spark-e25a1c?style=flat-square&labelColor=0e1116&logo=apachespark&logoColor=ede8df" alt="Apache Spark" /></a>
+  <a href="https://scipy.org/" title="SciPy"><img src="https://cdn.simpleicons.org/scipy/8caae6" height="40" alt="SciPy" /></a>
+  <a href="https://seaborn.pydata.org/" title="Seaborn"><img src="https://seaborn.pydata.org/_static/logo-mark-lightbg.svg" height="40" alt="Seaborn" /></a>
+  <a href="https://plotly.com/python/" title="Plotly"><img src="https://cdn.simpleicons.org/plotly/5c7cfa" height="40" alt="Plotly" /></a>
+  <a href="https://spark.apache.org/" title="Apache Spark"><img src="https://cdn.simpleicons.org/apachespark/e25a1c" height="40" alt="Apache Spark" /></a>
   <a href="https://xgboost.readthedocs.io/" title="XGBoost"><img src="https://img.shields.io/badge/XGBoost-189fdd?style=flat-square&labelColor=0e1116" alt="XGBoost" /></a>
   <a href="https://lightgbm.readthedocs.io/" title="LightGBM"><img src="https://img.shields.io/badge/LightGBM-3ddc84?style=flat-square&labelColor=0e1116" alt="LightGBM" /></a>
-  <a href="https://catboost.ai/" title="CatBoost"><img src="https://img.shields.io/badge/CatBoost-ffcc00?style=flat-square&labelColor=0e1116" alt="CatBoost" /></a>
-  <a href="https://spacy.io/" title="spaCy"><img src="https://img.shields.io/badge/spaCy-09a3d5?style=flat-square&labelColor=0e1116&logo=spacy&logoColor=ede8df" alt="spaCy" /></a>
-  <a href="https://www.nltk.org/" title="NLTK"><img src="https://img.shields.io/badge/NLTK-154f5b?style=flat-square&labelColor=0e1116" alt="NLTK" /></a>
-  <a href="https://www.statsmodels.org/" title="statsmodels"><img src="https://img.shields.io/badge/statsmodels-3c6e71?style=flat-square&labelColor=0e1116" alt="statsmodels" /></a>
-  <a href="https://pola.rs/" title="Polars"><img src="https://img.shields.io/badge/Polars-cd792c?style=flat-square&labelColor=0e1116&logo=polars&logoColor=ede8df" alt="Polars" /></a>
-  <a href="https://www.dask.org/" title="Dask"><img src="https://img.shields.io/badge/Dask-fc6e6b?style=flat-square&labelColor=0e1116&logo=dask&logoColor=ede8df" alt="Dask" /></a>
-  <a href="https://optuna.org/" title="Optuna"><img src="https://img.shields.io/badge/Optuna-1f4e79?style=flat-square&labelColor=0e1116&logo=optuna&logoColor=ede8df" alt="Optuna" /></a>
+  <a href="https://catboost.ai/" title="CatBoost"><img src="https://github.com/catboost.png?size=64" height="40" alt="CatBoost" /></a>
+  <a href="https://spacy.io/" title="spaCy"><img src="https://cdn.simpleicons.org/spacy/09a3d5" height="40" alt="spaCy" /></a>
+  <a href="https://www.nltk.org/" title="NLTK"><img src="https://github.com/nltk.png?size=64" height="40" alt="NLTK" /></a>
+  <a href="https://www.statsmodels.org/" title="statsmodels"><img src="https://www.statsmodels.org/stable/_images/statsmodels-logo-v2-horizontal.svg" height="40" alt="statsmodels" /></a>
+  <a href="https://pola.rs/" title="Polars"><img src="https://cdn.simpleicons.org/polars/cd792c" height="40" alt="Polars" /></a>
+  <a href="https://www.dask.org/" title="Dask"><img src="https://cdn.simpleicons.org/dask/fc6e6b" height="40" alt="Dask" /></a>
+  <a href="https://optuna.org/" title="Optuna"><img src="https://cdn.simpleicons.org/optuna/5c8bd6" height="40" alt="Optuna" /></a>
 </p>
 
 ### Mobile Development
@@ -222,15 +222,15 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://kotlinlang.org/" title="Kotlin"><img src="https://skillicons.dev/icons?i=kotlin" height="40" alt="Kotlin" /></a>
   <a href="https://developer.android.com/studio" title="Android Studio"><img src="https://skillicons.dev/icons?i=androidstudio" height="40" alt="Android Studio" /></a>
   <a href="https://developer.android.com/jetpack/compose" title="Jetpack Compose"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetpackcompose/jetpackcompose-original.svg" height="40" alt="Jetpack Compose" /></a>
-  <a href="https://reactnative.dev/" title="React Native"><img src="https://img.shields.io/badge/React_Native-61dafb?style=flat-square&labelColor=0e1116" alt="React Native" /></a>
+  <a href="https://reactnative.dev/" title="React Native"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/reactnative/reactnative-original.svg" height="40" alt="React Native" /></a>
   <a href="https://developer.apple.com/swift/" title="Swift"><img src="https://skillicons.dev/icons?i=swift" height="40" alt="Swift" /></a>
   <a href="https://ionicframework.com/" title="Ionic"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" height="40" alt="Ionic" /></a>
   <a href="https://dotnet.microsoft.com/apps/maui" title=".NET MAUI"><img src="https://skillicons.dev/icons?i=dotnet" height="40" alt=".NET MAUI" /></a>
   <a href="https://capacitorjs.com/" title="Capacitor"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/capacitor/capacitor-original.svg" height="40" alt="Capacitor" /></a>
   <a href="https://dotnet.microsoft.com/apps/xamarin" title="Xamarin"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xamarin/xamarin-original.svg" height="40" alt="Xamarin" /></a>
-  <a href="https://expo.dev/" title="Expo"><img src="https://img.shields.io/badge/Expo-000020?style=flat-square&labelColor=0e1116&logo=expo&logoColor=ede8df" alt="Expo" /></a>
-  <a href="https://nativescript.org/" title="NativeScript"><img src="https://img.shields.io/badge/NativeScript-3655ff?style=flat-square&labelColor=0e1116" alt="NativeScript" /></a>
-  <a href="https://web.dev/progressive-web-apps/" title="Progressive Web App"><img src="https://img.shields.io/badge/PWA-5a0fc8?style=flat-square&labelColor=0e1116" alt="Progressive Web App" /></a>
+  <a href="https://expo.dev/" title="Expo"><img src="https://cdn.simpleicons.org/expo/ede8df" height="40" alt="Expo" /></a>
+  <a href="https://nativescript.org/" title="NativeScript"><img src="https://cdn.simpleicons.org/nativescript/3655ff" height="40" alt="NativeScript" /></a>
+  <a href="https://web.dev/progressive-web-apps/" title="Progressive Web App"><img src="https://cdn.simpleicons.org/pwa/5a0fc8" height="40" alt="Progressive Web App" /></a>
 </p>
 
 ### DevOps, Platforms & Hardware
@@ -263,12 +263,12 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://www.ansible.com/" title="Ansible"><img src="https://skillicons.dev/icons?i=ansible" height="40" alt="Ansible" /></a>
   <a href="https://grafana.com/" title="Grafana"><img src="https://skillicons.dev/icons?i=grafana" height="40" alt="Grafana" /></a>
   <a href="https://prometheus.io/" title="Prometheus"><img src="https://skillicons.dev/icons?i=prometheus" height="40" alt="Prometheus" /></a>
-  <a href="https://argoproj.github.io/cd/" title="Argo CD"><img src="https://img.shields.io/badge/ArgoCD-ef7b4d?style=flat-square&labelColor=0e1116&logo=argo&logoColor=ede8df" alt="Argo CD" /></a>
-  <a href="https://helm.sh/" title="Helm"><img src="https://img.shields.io/badge/Helm-0f1689?style=flat-square&labelColor=0e1116&logo=helm&logoColor=ede8df" alt="Helm" /></a>
-  <a href="https://kafka.apache.org/" title="Apache Kafka"><img src="https://img.shields.io/badge/Kafka-231f20?style=flat-square&labelColor=0e1116&logo=apachekafka&logoColor=ede8df" alt="Apache Kafka" /></a>
-  <a href="https://www.rabbitmq.com/" title="RabbitMQ"><img src="https://img.shields.io/badge/RabbitMQ-ff6600?style=flat-square&labelColor=0e1116&logo=rabbitmq&logoColor=ede8df" alt="RabbitMQ" /></a>
-  <a href="https://www.vaultproject.io/" title="HashiCorp Vault"><img src="https://img.shields.io/badge/Vault-ffcf25?style=flat-square&labelColor=0e1116&logo=vault&logoColor=ffcf25" alt="HashiCorp Vault" /></a>
-  <a href="https://www.sonarsource.com/" title="SonarQube"><img src="https://img.shields.io/badge/SonarQube-4e9bcd?style=flat-square&labelColor=0e1116&logo=sonarqubecloud&logoColor=ede8df" alt="SonarQube" /></a>
+  <a href="https://argoproj.github.io/cd/" title="Argo CD"><img src="https://cdn.simpleicons.org/argo/ef7b4d" height="40" alt="Argo CD" /></a>
+  <a href="https://helm.sh/" title="Helm"><img src="https://cdn.simpleicons.org/helm/4a90e2" height="40" alt="Helm" /></a>
+  <a href="https://kafka.apache.org/" title="Apache Kafka"><img src="https://cdn.simpleicons.org/apachekafka/ede8df" height="40" alt="Apache Kafka" /></a>
+  <a href="https://www.rabbitmq.com/" title="RabbitMQ"><img src="https://cdn.simpleicons.org/rabbitmq/ff6600" height="40" alt="RabbitMQ" /></a>
+  <a href="https://www.vaultproject.io/" title="HashiCorp Vault"><img src="https://cdn.simpleicons.org/vault/ffcf25" height="40" alt="HashiCorp Vault" /></a>
+  <a href="https://www.sonarsource.com/" title="SonarQube"><img src="https://cdn.simpleicons.org/sonarqubecloud/4e9bcd" height="40" alt="SonarQube" /></a>
 </p>
 
 <a id="toolbox"></a>
