@@ -65,38 +65,38 @@ Three things shape how I work:
 
 <a id="focus"></a>
 
-## 🎯 What I do
+## What I do
 
 The full set of disciplines I work across — not everything at the same depth, but all of it hands-on.
 
 | Discipline | What that means in practice |
 | :-- | :-- |
-| 🔴 **Penetration testing** | Scoped internal and external assessments: recon, enumeration, exploitation, privilege escalation, reporting with reproduction steps |
-| 🧪 **Malware analysis** | Static and dynamic triage, unpacking, behavioural and IOC extraction, YARA/Sigma rule authoring, sandbox and isolate-and-observe workflows |
-| 🪟 **Active Directory security** | AD enumeration and attack-path mapping, Kerberos abuse, ACL/AD CS misconfigurations, tier-0 hardening and detection engineering |
-| 🕵️ **Threat intelligence & modeling** | STRIDE and attack-tree modeling, MITRE ATT&CK mapping, adversary profiling, indicator enrichment and prioritisation |
-| 🚨 **Digital forensics & IR** | Memory and disk acquisition, timeline reconstruction, log and packet analysis, containment and post-incident hardening |
-| 🧷 **Application security** | Secure code review, OWASP Top 10 and API Top 10 testing, authentication/authorisation design, dependency and supply-chain review |
-| 🌐 **Web development** | React/TypeScript front ends, accessible design systems, performance budgets and SEO-sane markup |
-| 📱 **App development** | Flutter and Android builds, cross-platform mobile clients, offline-first state and API integration |
-| ⚙️ **Backend & APIs** | Python and Node services, REST/GraphQL/tRPC design, queues, background workers and auth boundaries |
-| 🗄️ **Databases & data engineering** | Relational and document modelling, indexing and query tuning, ETL and telemetry pipelines |
-| 🤖 **Machine learning** | Supervised training and evaluation, feature work, model comparison, and knowing when *not* to use ML |
-| 👁️ **Computer vision** | Real-time stream ingestion, YOLO/OpenCV inference pipelines, tracking and anomaly eventing |
-| 🧠 **AI agents & automation** | State machines, tool calling, memory, planning/reflection loops, sandboxed execution and bounded autonomy |
-| ✍️ **Prompt engineering & LLM systems** | Prompt and context design, structured output, retrieval-augmented pipelines, evaluation harnesses and guardrails |
-| 🐧 **Linux & systems** | Kernel namespaces, systemd, cgroups, shell automation, hardening and low-level debugging |
-| ☁️ **DevOps & infrastructure** | Reproducible environments, CI/CD, containers, observability and least-privilege deployment |
-| 🔌 **Hardware & IoT** | Raspberry Pi and Arduino experiments, firmware curiosity, sensor telemetry and physical-layer thinking |
-| 📝 **Research & writing** | CTF write-ups, lab documentation, technical notes, and turning findings into things other people can act on |
+| **Penetration testing** | Scoped internal and external assessments: recon, enumeration, exploitation, privilege escalation, reporting with reproduction steps |
+| **Malware analysis** | Static and dynamic triage, unpacking, behavioural and IOC extraction, YARA/Sigma rule authoring, sandbox and isolate-and-observe workflows |
+| **Active Directory security** | AD enumeration and attack-path mapping, Kerberos abuse, ACL/AD CS misconfigurations, tier-0 hardening and detection engineering |
+| **Threat intelligence & modeling** | STRIDE and attack-tree modeling, MITRE ATT&CK mapping, adversary profiling, indicator enrichment and prioritisation |
+| **Digital forensics & IR** | Memory and disk acquisition, timeline reconstruction, log and packet analysis, containment and post-incident hardening |
+| **Application security** | Secure code review, OWASP Top 10 and API Top 10 testing, authentication/authorisation design, dependency and supply-chain review |
+| **Web development** | React/TypeScript front ends, accessible design systems, performance budgets and SEO-sane markup |
+| **App development** | Flutter and Android builds, cross-platform mobile clients, offline-first state and API integration |
+| **Backend & APIs** | Python and Node services, REST/GraphQL/tRPC design, queues, background workers and auth boundaries |
+| **Databases & data engineering** | Relational and document modelling, indexing and query tuning, ETL and telemetry pipelines |
+| **Machine learning** | Supervised training and evaluation, feature work, model comparison, and knowing when *not* to use ML |
+| **Computer vision** | Real-time stream ingestion, YOLO/OpenCV inference pipelines, tracking and anomaly eventing |
+| **AI agents & automation** | State machines, tool calling, memory, planning/reflection loops, sandboxed execution and bounded autonomy |
+| **Prompt engineering & LLM systems** | Prompt and context design, structured output, retrieval-augmented pipelines, evaluation harnesses and guardrails |
+| **Linux & systems** | Kernel namespaces, systemd, cgroups, shell automation, hardening and low-level debugging |
+| **DevOps & infrastructure** | Reproducible environments, CI/CD, containers, observability and least-privilege deployment |
+| **Hardware & IoT** | Raspberry Pi and Arduino experiments, firmware curiosity, sensor telemetry and physical-layer thinking |
+| **Research & writing** | CTF write-ups, lab documentation, technical notes, and turning findings into things other people can act on |
 
 <a id="skills"></a>
 
-## 🛠️ Skills
+## Skills
 
 Every icon is a link — click any logo to open the official site, docs or download page.
 
-### 💻 Languages
+### Languages
 
 <p align="left">
   <a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=py" height="40" alt="Python" /></a>
@@ -124,7 +124,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://developer.apple.com/documentation/objectivec" title="Objective-C"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/objectivec/objectivec-plain.svg" height="40" alt="Objective-C" /></a>
 </p>
 
-### 🌐 Frontend & Backend
+### Frontend & Backend
 
 <p align="left">
   <a href="https://react.dev/" title="React"><img src="https://skillicons.dev/icons?i=react" height="40" alt="React" /></a>
@@ -158,7 +158,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://htmx.org/" title="htmx"><img src="https://img.shields.io/badge/htmx-3366cc?style=flat-square&labelColor=0e1116" alt="htmx" /></a>
 </p>
 
-### 🗄️ Databases
+### Databases
 
 <p align="left">
   <a href="https://www.postgresql.org/" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres" height="40" alt="PostgreSQL" /></a>
@@ -185,7 +185,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://www.mongodb.com/products/platform/atlas-database" title="MongoDB Atlas"><img src="https://img.shields.io/badge/Atlas-47a248?style=flat-square&labelColor=0e1116&logo=mongodb&logoColor=ede8df" alt="MongoDB Atlas" /></a>
 </p>
 
-### 📊 Data Science & Machine Learning
+### Data Science & Machine Learning
 
 <p align="left">
   <a href="https://pytorch.org/" title="PyTorch"><img src="https://skillicons.dev/icons?i=pytorch" height="40" alt="PyTorch" /></a>
@@ -214,7 +214,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://optuna.org/" title="Optuna"><img src="https://img.shields.io/badge/Optuna-1f4e79?style=flat-square&labelColor=0e1116&logo=optuna&logoColor=ede8df" alt="Optuna" /></a>
 </p>
 
-### 📱 Mobile Development
+### Mobile Development
 
 <p align="left">
   <a href="https://flutter.dev/" title="Flutter"><img src="https://skillicons.dev/icons?i=flutter" height="40" alt="Flutter" /></a>
@@ -233,7 +233,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://web.dev/progressive-web-apps/" title="Progressive Web App"><img src="https://img.shields.io/badge/PWA-5a0fc8?style=flat-square&labelColor=0e1116" alt="Progressive Web App" /></a>
 </p>
 
-### 🚀 DevOps, Platforms & Hardware
+### DevOps, Platforms & Hardware
 
 <p align="left">
   <a href="https://www.kernel.org/" title="Linux"><img src="https://skillicons.dev/icons?i=linux" height="40" alt="Linux" /></a>
@@ -273,11 +273,11 @@ Every icon is a link — click any logo to open the official site, docs or downl
 
 <a id="toolbox"></a>
 
-## 🧰 Toolbox
+## Toolbox
 
 *The security stack, malware-analysis bench and AI tooling I work with — all linked to their official sources.*
 
-### 🛡️ Security & Active Directory
+### Security & Active Directory
 
 <p align="left">
   <a href="https://www.kali.org/" title="Kali Linux"><img src="https://img.shields.io/badge/Kali_Linux-557c94?style=flat-square&labelColor=0e1116&logo=kalilinux&logoColor=ede8df" alt="Kali Linux" /></a>
@@ -302,7 +302,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://github.com/dirkjanm/krbrelayx" title="krbrelayx"><img src="https://img.shields.io/badge/krbrelayx-8b1a1a?style=flat-square&labelColor=0e1116" alt="krbrelayx" /></a>
 </p>
 
-### 🌐 Web & Network Exploitation
+### Web & Network Exploitation
 
 <p align="left">
   <a href="https://portswigger.net/burp" title="Burp Suite"><img src="https://img.shields.io/badge/Burp_Suite-ff6633?style=flat-square&labelColor=0e1116&logo=burpsuite&logoColor=ede8df" alt="Burp Suite" /></a>
@@ -338,7 +338,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://owasp.org/www-project-top-ten/" title="OWASP Top 10"><img src="https://img.shields.io/badge/OWASP_Top_10-000000?style=flat-square&labelColor=0e1116&logo=owasp&logoColor=ede8df" alt="OWASP Top 10" /></a>
 </p>
 
-### 🧪 Malware Analysis & Forensics
+### Malware Analysis & Forensics
 
 <p align="left">
   <a href="https://github.com/volatilityfoundation/volatility3" title="Volatility"><img src="https://img.shields.io/badge/Volatility-6d4c9c?style=flat-square&labelColor=0e1116" alt="Volatility" /></a>
@@ -361,7 +361,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://gchq.github.io/CyberChef/" title="CyberChef"><img src="https://img.shields.io/badge/CyberChef-1f6feb?style=flat-square&labelColor=0e1116" alt="CyberChef" /></a>
 </p>
 
-### 🤖 AI & Agent Tooling
+### AI & Agent Tooling
 
 <p align="left">
   <a href="https://pytorch.org/" title="PyTorch"><img src="https://img.shields.io/badge/PyTorch-ee4c2c?style=flat-square&labelColor=0e1116&logo=pytorch&logoColor=ede8df" alt="PyTorch" /></a>
@@ -401,7 +401,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://n8n.io/" title="n8n"><img src="https://img.shields.io/badge/n8n-ea4b71?style=flat-square&labelColor=0e1116&logo=n8n&logoColor=ede8df" alt="n8n" /></a>
 </p>
 
-### 💻 Extra Languages & Shells
+### Extra Languages & Shells
 
 <p align="left">
   <a href="https://en.wikipedia.org/wiki/Assembly_language" title="Assembly"><img src="https://img.shields.io/badge/Assembly-6e4c13?style=flat-square&labelColor=0e1116" alt="Assembly" /></a>
@@ -419,10 +419,10 @@ Every icon is a link — click any logo to open the official site, docs or downl
 
 <a id="certifications"></a>
 
-## 📚 Certifications & Hands-on Labs
+## Certifications & Hands-on Labs
 
 <p align="left">
-  🔭 <strong>Focus:</strong> offensive security &amp; pentesting · web application exploitation · threat modeling &amp; defense
+  <strong>Focus:</strong> offensive security &amp; pentesting · web application exploitation · threat modeling &amp; defense
 </p>
 
 | Credential | Issuer | Year | Verify |
@@ -456,7 +456,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
 
 <a id="stats"></a>
 
-## 📊 GitHub stats
+## GitHub stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mr-Nobody-Anonymous&show_icons=true&hide_border=true&rank_icon=github&cache_seconds=86400&bg_color=0e1116&title_color=e9a268&text_color=ede8df&icon_color=e9a268" alt="GitHub stats" />
@@ -496,7 +496,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
 
 <a id="connect"></a>
 
-## 🌐 Connect
+## Connect
 
 <p align="left">
   <a href="https://www.linkedin.com/in/beamlak-sintayehu-a47b4b281/"><img src="https://img.shields.io/badge/LinkedIn-Beamlak%20Sintayehu-0a66c2?style=flat-square&labelColor=0e1116&logo=linkedin&logoColor=ede8df" alt="LinkedIn" /></a>
@@ -508,14 +508,14 @@ Every icon is a link — click any logo to open the official site, docs or downl
 </p>
 
 <p align="left">
-  💬 Open to collaborations, security research and interesting problems. The fastest way to reach me is email — or open an issue on any repository.
+  Open to collaborations, security research and interesting problems. The fastest way to reach me is email — or open an issue on any repository.
 </p>
 
 ---
 
 <p align="center">
   <a href="https://mr-nobody-anonymous.github.io/Mr-Nobody-Anonymous/">
-    <img src="https://img.shields.io/badge/%E2%AD%90%20Visit%20the%20portfolio-Interactive%20terminal%20%C2%B7%20case%20files%20%C2%B7%20telemetry-e9a268?style=for-the-badge&labelColor=0e1116" alt="Visit the portfolio" />
+    <img src="https://img.shields.io/badge/Visit%20the%20portfolio-Interactive%20terminal%20%C2%B7%20case%20files%20%C2%B7%20telemetry-e9a268?style=for-the-badge&labelColor=0e1116" alt="Visit the portfolio" />
   </a>
 </p>
 
