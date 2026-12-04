@@ -318,7 +318,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://github.com/OJ/gobuster" title="Gobuster"><img src="https://img.shields.io/badge/Gobuster-2f6f4e?style=flat-square&labelColor=0e1116" alt="Gobuster" /></a>
   <a href="https://github.com/epi052/feroxbuster" title="feroxbuster"><img src="https://img.shields.io/badge/feroxbuster-2f6f4e?style=flat-square&labelColor=0e1116" alt="feroxbuster" /></a>
   <a href="https://sqlmap.org/" title="sqlmap"><img src="https://www.google.com/s2/favicons?domain=sqlmap.org&sz=64" height="40" alt="sqlmap" /></a>
-  <a href="https://github.com/sullo/nikto" title="Nikto"><img src="https://img.shields.io/badge/Nikto-b23a3a?style=flat-square&labelColor=0e1116" alt="Nikto" /></a>
+  <a href="https://github.com/sullo/nikto" title="Nikto"><img src="https://www.kali.org/tools/nikto/images/nikto-logo.svg" height="40" alt="Nikto" /></a>
   <a href="https://wpscan.com/" title="WPScan"><img src="https://www.google.com/s2/favicons?domain=wpscan.com&sz=64" height="40" alt="WPScan" /></a>
   <a href="https://nmap.org/" title="Nmap"><img src="https://nmap.org/images/sitelogo-nmap.svg" height="40" alt="Nmap" /></a>
   <a href="https://github.com/robertdavidgraham/masscan" title="Masscan"><img src="https://img.shields.io/badge/Masscan-0e4d7a?style=flat-square&labelColor=0e1116" alt="Masscan" /></a>
@@ -328,12 +328,12 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://censys.com/" title="Censys"><img src="https://www.google.com/s2/favicons?domain=censys.com&sz=64" height="40" alt="Censys" /></a>
   <a href="https://www.wireshark.org/" title="Wireshark"><img src="https://cdn.simpleicons.org/wireshark/29b6f6" height="40" alt="Wireshark" /></a>
   <a href="https://www.tcpdump.org/" title="tcpdump"><img src="https://img.shields.io/badge/tcpdump-4a7c59?style=flat-square&labelColor=0e1116" alt="tcpdump" /></a>
-  <a href="https://nmap.org/ncat/" title="Ncat"><img src="https://img.shields.io/badge/Ncat-0e4d7a?style=flat-square&labelColor=0e1116" alt="Ncat" /></a>
+  <a href="https://nmap.org/ncat/" title="Ncat"><img src="https://www.kali.org/tools/netcat/images/netcat-logo.svg" height="40" alt="Ncat" /></a>
   <a href="https://github.com/bettercap/bettercap" title="bettercap"><img src="https://github.com/bettercap.png?size=64" height="40" alt="bettercap" /></a>
-  <a href="https://www.aircrack-ng.org/" title="Aircrack-ng"><img src="https://img.shields.io/badge/Aircrack--ng-c1272d?style=flat-square&labelColor=0e1116" alt="Aircrack-ng" /></a>
-  <a href="https://github.com/vanhauser-thc/thc-hydra" title="Hydra"><img src="https://img.shields.io/badge/Hydra-c1272d?style=flat-square&labelColor=0e1116" alt="Hydra" /></a>
+  <a href="https://www.aircrack-ng.org/" title="Aircrack-ng"><img src="https://www.kali.org/tools/aircrack-ng/images/aircrack-ng-logo.svg" height="40" alt="Aircrack-ng" /></a>
+  <a href="https://github.com/vanhauser-thc/thc-hydra" title="Hydra"><img src="https://www.kali.org/tools/hydra/images/hydra-logo.svg" height="40" alt="Hydra" /></a>
   <a href="https://hashcat.net/" title="Hashcat"><img src="https://hashcat.net/favicon.ico" height="40" alt="Hashcat" /></a>
-  <a href="https://www.openwall.com/john/" title="John the Ripper"><img src="https://img.shields.io/badge/John_the_Ripper-6e4c13?style=flat-square&labelColor=0e1116" alt="John the Ripper" /></a>
+  <a href="https://www.openwall.com/john/" title="John the Ripper"><img src="https://www.kali.org/tools/john/images/john-logo.svg" height="40" alt="John the Ripper" /></a>
   <a href="https://www.metasploit.com/" title="Metasploit"><img src="https://cdn.simpleicons.org/metasploit/2596cd" height="40" alt="Metasploit" /></a>
   <a href="https://www.ired.team/" title="Red Team Notes"><img src="https://img.shields.io/badge/Red_Team_Notes-c1272d?style=flat-square&labelColor=0e1116" alt="Red Team Notes" /></a>
   <a href="https://mitre-attack.github.io/attack-navigator/" title="MITRE ATT&CK"><img src="https://img.shields.io/badge/MITRE_ATT%26CK-c1272d?style=flat-square&labelColor=0e1116" alt="MITRE ATT&CK" /></a>
