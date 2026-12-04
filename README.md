@@ -459,16 +459,12 @@ Every icon is a link — click any logo to open the official site, docs or downl
 ## GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mr-Nobody-Anonymous&show_icons=true&hide_border=true&rank_icon=github&cache_seconds=86400&bg_color=0e1116&title_color=e9a268&text_color=ede8df&icon_color=e9a268" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mr-Nobody-Anonymous&layout=compact&langs_count=10&hide_border=true&cache_seconds=86400&bg_color=0e1116&title_color=e9a268&text_color=ede8df" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=Mr-Nobody-Anonymous&show_icons=true&hide_border=true&rank_icon=github&cache_seconds=86400&bg_color=0e1116&title_color=e9a268&text_color=ede8df&icon_color=e9a268" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Mr-Nobody-Anonymous&layout=compact&langs_count=10&hide_border=true&cache_seconds=86400&bg_color=0e1116&title_color=e9a268&text_color=ede8df" alt="Most used languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Mr-Nobody-Anonymous&hide_border=true&background=0e1116&border=1b1f25&stroke=e9a268&ring=e9a268&fire=e9a268&currStreakNum=ede8df&sideNums=ede8df&currStreakLabel=e9a268&sideLabels=8a8f96&dates=8a8f96" alt="Contribution streak" />
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/e9a268/Mr-Nobody-Anonymous" alt="Contribution calendar — the last year of commits" width="100%" />
 </p>
 
 <p align="center">
@@ -517,8 +513,4 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://mr-nobody-anonymous.github.io/Mr-Nobody-Anonymous/">
     <img src="https://img.shields.io/badge/Visit%20the%20portfolio-Interactive%20terminal%20%C2%B7%20case%20files%20%C2%B7%20telemetry-e9a268?style=for-the-badge&labelColor=0e1116" alt="Visit the portfolio" />
   </a>
-</p>
-
-<p align="center">
-  <sub>Built with React, TypeScript and a healthy distrust of defaults. · <a href="#top">Back to top</a></sub>
 </p>
