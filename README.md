@@ -240,6 +240,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://ubuntu.com/" title="Ubuntu"><img src="https://skillicons.dev/icons?i=ubuntu" height="40" alt="Ubuntu" /></a>
   <a href="https://www.debian.org/" title="Debian"><img src="https://skillicons.dev/icons?i=debian" height="40" alt="Debian" /></a>
   <a href="https://www.docker.com/" title="Docker"><img src="https://skillicons.dev/icons?i=docker" height="40" alt="Docker" /></a>
+  <a href="https://podman.io/" title="Podman"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/podman/podman-original.svg" height="40" alt="Podman" /></a>
   <a href="https://kubernetes.io/" title="Kubernetes"><img src="https://skillicons.dev/icons?i=kubernetes" height="40" alt="Kubernetes" /></a>
   <a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git" height="40" alt="Git" /></a>
   <a href="https://github.com/" title="GitHub"><img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" /></a>
@@ -281,6 +282,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
 
 <p align="left">
   <a href="https://www.kali.org/" title="Kali Linux"><img src="https://cdn.simpleicons.org/kalilinux/5599ff" height="40" alt="Kali Linux" /></a>
+  <a href="https://www.parrotsec.org/" title="Parrot OS"><img src="https://cdn.simpleicons.org/parrotsecurity/15e0ed" height="40" alt="Parrot OS" /></a>
   <a href="https://www.offsec.com/" title="OffSec"><img src="https://www.google.com/s2/favicons?domain=www.offsec.com&sz=64" height="40" alt="OffSec" /></a>
   <a href="https://bloodhound.readthedocs.io/" title="BloodHound"><img src="https://github.com/BloodHoundAD.png?size=64" height="40" alt="BloodHound" /></a>
   <a href="https://github.com/BloodHoundAD/SharpHound" title="SharpHound"><img src="https://img.shields.io/badge/SharpHound-8b1a1a?style=flat-square&labelColor=0e1116" alt="SharpHound" /></a>
