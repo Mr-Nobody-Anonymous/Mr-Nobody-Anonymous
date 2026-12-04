@@ -204,7 +204,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://plotly.com/python/" title="Plotly"><img src="https://cdn.simpleicons.org/plotly/5c7cfa" height="40" alt="Plotly" /></a>
   <a href="https://spark.apache.org/" title="Apache Spark"><img src="https://cdn.simpleicons.org/apachespark/e25a1c" height="40" alt="Apache Spark" /></a>
   <a href="https://xgboost.readthedocs.io/" title="XGBoost"><img src="https://img.shields.io/badge/XGBoost-189fdd?style=flat-square&labelColor=0e1116" alt="XGBoost" /></a>
-  <a href="https://lightgbm.readthedocs.io/" title="LightGBM"><img src="https://img.shields.io/badge/LightGBM-3ddc84?style=flat-square&labelColor=0e1116" alt="LightGBM" /></a>
+  <a href="https://lightgbm.readthedocs.io/" title="LightGBM"><img src="https://raw.githubusercontent.com/microsoft/LightGBM/main/docs/_static/images/favicon.ico" height="40" alt="LightGBM" /></a>
   <a href="https://catboost.ai/" title="CatBoost"><img src="https://github.com/catboost.png?size=64" height="40" alt="CatBoost" /></a>
   <a href="https://spacy.io/" title="spaCy"><img src="https://cdn.simpleicons.org/spacy/09a3d5" height="40" alt="spaCy" /></a>
   <a href="https://www.nltk.org/" title="NLTK"><img src="https://github.com/nltk.png?size=64" height="40" alt="NLTK" /></a>
@@ -285,22 +285,22 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://www.parrotsec.org/" title="Parrot OS"><img src="https://cdn.simpleicons.org/parrotsecurity/15e0ed" height="40" alt="Parrot OS" /></a>
   <a href="https://www.offsec.com/" title="OffSec"><img src="https://www.google.com/s2/favicons?domain=www.offsec.com&sz=64" height="40" alt="OffSec" /></a>
   <a href="https://bloodhound.readthedocs.io/" title="BloodHound"><img src="https://github.com/BloodHoundAD.png?size=64" height="40" alt="BloodHound" /></a>
-  <a href="https://github.com/BloodHoundAD/SharpHound" title="SharpHound"><img src="https://img.shields.io/badge/SharpHound-8b1a1a?style=flat-square&labelColor=0e1116" alt="SharpHound" /></a>
-  <a href="https://github.com/gentilkiwi/mimikatz" title="Mimikatz"><img src="https://img.shields.io/badge/Mimikatz-b23a3a?style=flat-square&labelColor=0e1116" alt="Mimikatz" /></a>
+  <a href="https://github.com/BloodHoundAD/SharpHound" title="SharpHound"><img src="https://www.kali.org/tools/sharphound/images/sharphound-logo.svg" height="40" alt="SharpHound" /></a>
+  <a href="https://github.com/gentilkiwi/mimikatz" title="Mimikatz"><img src="https://www.kali.org/tools/mimikatz/images/mimikatz-logo.svg" height="40" alt="Mimikatz" /></a>
   <a href="https://github.com/GhostPack/Rubeus" title="Rubeus"><img src="https://github.com/GhostPack.png?size=64" height="40" alt="Rubeus" /></a>
   <a href="https://github.com/GhostPack/Certify" title="Certify"><img src="https://img.shields.io/badge/Certify-6d4c9c?style=flat-square&labelColor=0e1116" alt="Certify" /></a>
-  <a href="https://github.com/fortra/impacket" title="Impacket"><img src="https://img.shields.io/badge/Impacket-1f6feb?style=flat-square&labelColor=0e1116" alt="Impacket" /></a>
+  <a href="https://github.com/fortra/impacket" title="Impacket"><img src="https://www.kali.org/tools/impacket/images/impacket-logo.svg" height="40" alt="Impacket" /></a>
   <a href="https://github.com/Pennyw0rth/NetExec" title="NetExec"><img src="https://github.com/Pennyw0rth.png?size=64" height="40" alt="NetExec" /></a>
-  <a href="https://github.com/byt3bl33d3r/CrackMapExec" title="CrackMapExec"><img src="https://img.shields.io/badge/CrackMapExec-2f6f4e?style=flat-square&labelColor=0e1116" alt="CrackMapExec" /></a>
+  <a href="https://github.com/byt3bl33d3r/CrackMapExec" title="CrackMapExec"><img src="https://www.kali.org/tools/crackmapexec/images/crackmapexec-logo.svg" height="40" alt="CrackMapExec" /></a>
   <a href="https://github.com/ly4k/Certipy" title="Certipy (AD CS)"><img src="https://img.shields.io/badge/Certipy-2f6f4e?style=flat-square&labelColor=0e1116" alt="Certipy (AD CS)" /></a>
   <a href="https://github.com/ropnop/kerbrute" title="Kerbrute"><img src="https://img.shields.io/badge/Kerbrute-2f6f4e?style=flat-square&labelColor=0e1116" alt="Kerbrute" /></a>
-  <a href="https://github.com/lgandx/Responder" title="Responder"><img src="https://img.shields.io/badge/Responder-c96f3f?style=flat-square&labelColor=0e1116" alt="Responder" /></a>
-  <a href="https://github.com/Hackplayers/evil-winrm" title="Evil-WinRM"><img src="https://img.shields.io/badge/Evil--WinRM-7b3fa0?style=flat-square&labelColor=0e1116" alt="Evil-WinRM" /></a>
-  <a href="https://github.com/PowerShellMafia/PowerSploit" title="PowerView"><img src="https://img.shields.io/badge/PowerView-5391fe?style=flat-square&labelColor=0e1116" alt="PowerView" /></a>
-  <a href="https://github.com/CravateRouge/bloodyAD" title="bloodyAD"><img src="https://img.shields.io/badge/bloodyAD-8b1a1a?style=flat-square&labelColor=0e1116" alt="bloodyAD" /></a>
+  <a href="https://github.com/lgandx/Responder" title="Responder"><img src="https://www.kali.org/tools/responder/images/responder-logo.svg" height="40" alt="Responder" /></a>
+  <a href="https://github.com/Hackplayers/evil-winrm" title="Evil-WinRM"><img src="https://www.kali.org/tools/evil-winrm/images/evil-winrm-logo.svg" height="40" alt="Evil-WinRM" /></a>
+  <a href="https://github.com/PowerShellMafia/PowerSploit" title="PowerView"><img src="https://www.kali.org/tools/powersploit/images/powersploit-logo.svg" height="40" alt="PowerView" /></a>
+  <a href="https://github.com/CravateRouge/bloodyAD" title="bloodyAD"><img src="https://www.kali.org/tools/bloodyad/images/bloodyad-logo.svg" height="40" alt="bloodyAD" /></a>
   <a href="https://github.com/SnaffCon/Snaffler" title="Snaffler"><img src="https://img.shields.io/badge/Snaffler-2f6f4e?style=flat-square&labelColor=0e1116" alt="Snaffler" /></a>
   <a href="https://ldap.com/" title="ldapsearch"><img src="https://img.shields.io/badge/ldapsearch-5c6bc0?style=flat-square&labelColor=0e1116" alt="ldapsearch" /></a>
-  <a href="https://github.com/CiscoCXSecurity/enum4linux-ng" title="enum4linux-ng"><img src="https://img.shields.io/badge/enum4linux--ng-4a7c59?style=flat-square&labelColor=0e1116" alt="enum4linux-ng" /></a>
+  <a href="https://github.com/CiscoCXSecurity/enum4linux-ng" title="enum4linux-ng"><img src="https://www.kali.org/tools/enum4linux-ng/images/enum4linux-ng-logo.svg" height="40" alt="enum4linux-ng" /></a>
   <a href="https://github.com/dirkjanm/krbrelayx" title="krbrelayx"><img src="https://img.shields.io/badge/krbrelayx-8b1a1a?style=flat-square&labelColor=0e1116" alt="krbrelayx" /></a>
 </p>
 
@@ -310,24 +310,24 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://portswigger.net/burp" title="Burp Suite"><img src="https://cdn.simpleicons.org/burpsuite/ff6633" height="40" alt="Burp Suite" /></a>
   <a href="https://www.zaproxy.org/" title="OWASP ZAP"><img src="https://raw.githubusercontent.com/zaproxy/zaproxy/main/zap/src/main/resources/resource/zap256x256.png" height="40" alt="OWASP ZAP" /></a>
   <a href="https://github.com/projectdiscovery/nuclei" title="Nuclei"><img src="https://github.com/projectdiscovery.png?size=64" height="40" alt="Nuclei" /></a>
-  <a href="https://github.com/projectdiscovery/subfinder" title="Subfinder"><img src="https://img.shields.io/badge/Subfinder-1f6feb?style=flat-square&labelColor=0e1116" alt="Subfinder" /></a>
+  <a href="https://github.com/projectdiscovery/subfinder" title="Subfinder"><img src="https://www.kali.org/tools/subfinder/images/subfinder-logo.svg" height="40" alt="Subfinder" /></a>
   <a href="https://github.com/projectdiscovery/httpx" title="httpx"><img src="https://img.shields.io/badge/httpx-1f6feb?style=flat-square&labelColor=0e1116" alt="httpx" /></a>
   <a href="https://github.com/projectdiscovery/katana" title="Katana"><img src="https://img.shields.io/badge/Katana-1f6feb?style=flat-square&labelColor=0e1116" alt="Katana" /></a>
-  <a href="https://github.com/owasp-amass/amass" title="OWASP Amass"><img src="https://img.shields.io/badge/Amass-4a7c59?style=flat-square&labelColor=0e1116" alt="OWASP Amass" /></a>
+  <a href="https://github.com/owasp-amass/amass" title="OWASP Amass"><img src="https://www.kali.org/tools/amass/images/amass-logo.svg" height="40" alt="OWASP Amass" /></a>
   <a href="https://github.com/ffuf/ffuf" title="ffuf"><img src="https://github.com/ffuf.png?size=64" height="40" alt="ffuf" /></a>
-  <a href="https://github.com/OJ/gobuster" title="Gobuster"><img src="https://img.shields.io/badge/Gobuster-2f6f4e?style=flat-square&labelColor=0e1116" alt="Gobuster" /></a>
-  <a href="https://github.com/epi052/feroxbuster" title="feroxbuster"><img src="https://img.shields.io/badge/feroxbuster-2f6f4e?style=flat-square&labelColor=0e1116" alt="feroxbuster" /></a>
+  <a href="https://github.com/OJ/gobuster" title="Gobuster"><img src="https://www.kali.org/tools/gobuster/images/gobuster-logo.svg" height="40" alt="Gobuster" /></a>
+  <a href="https://github.com/epi052/feroxbuster" title="feroxbuster"><img src="https://www.kali.org/tools/feroxbuster/images/feroxbuster-logo.svg" height="40" alt="feroxbuster" /></a>
   <a href="https://sqlmap.org/" title="sqlmap"><img src="https://www.google.com/s2/favicons?domain=sqlmap.org&sz=64" height="40" alt="sqlmap" /></a>
   <a href="https://github.com/sullo/nikto" title="Nikto"><img src="https://www.kali.org/tools/nikto/images/nikto-logo.svg" height="40" alt="Nikto" /></a>
   <a href="https://wpscan.com/" title="WPScan"><img src="https://www.google.com/s2/favicons?domain=wpscan.com&sz=64" height="40" alt="WPScan" /></a>
   <a href="https://nmap.org/" title="Nmap"><img src="https://nmap.org/images/sitelogo-nmap.svg" height="40" alt="Nmap" /></a>
-  <a href="https://github.com/robertdavidgraham/masscan" title="Masscan"><img src="https://img.shields.io/badge/Masscan-0e4d7a?style=flat-square&labelColor=0e1116" alt="Masscan" /></a>
-  <a href="https://github.com/laramies/theHarvester" title="theHarvester"><img src="https://img.shields.io/badge/theHarvester-4a7c59?style=flat-square&labelColor=0e1116" alt="theHarvester" /></a>
+  <a href="https://github.com/robertdavidgraham/masscan" title="Masscan"><img src="https://www.kali.org/tools/masscan/images/masscan-logo.svg" height="40" alt="Masscan" /></a>
+  <a href="https://github.com/laramies/theHarvester" title="theHarvester"><img src="https://www.kali.org/tools/theharvester/images/theharvester-logo.svg" height="40" alt="theHarvester" /></a>
   <a href="https://github.com/shmilylty/OneForAll" title="OneForAll"><img src="https://img.shields.io/badge/OneForAll-1f6feb?style=flat-square&labelColor=0e1116" alt="OneForAll" /></a>
   <a href="https://www.shodan.io/" title="Shodan"><img src="https://www.google.com/s2/favicons?domain=www.shodan.io&sz=64" height="40" alt="Shodan" /></a>
   <a href="https://censys.com/" title="Censys"><img src="https://www.google.com/s2/favicons?domain=censys.com&sz=64" height="40" alt="Censys" /></a>
   <a href="https://www.wireshark.org/" title="Wireshark"><img src="https://cdn.simpleicons.org/wireshark/29b6f6" height="40" alt="Wireshark" /></a>
-  <a href="https://www.tcpdump.org/" title="tcpdump"><img src="https://img.shields.io/badge/tcpdump-4a7c59?style=flat-square&labelColor=0e1116" alt="tcpdump" /></a>
+  <a href="https://www.tcpdump.org/" title="tcpdump"><img src="https://www.kali.org/tools/tcpdump/images/tcpdump-logo.svg" height="40" alt="tcpdump" /></a>
   <a href="https://nmap.org/ncat/" title="Ncat"><img src="https://www.kali.org/tools/netcat/images/netcat-logo.svg" height="40" alt="Ncat" /></a>
   <a href="https://github.com/bettercap/bettercap" title="bettercap"><img src="https://github.com/bettercap.png?size=64" height="40" alt="bettercap" /></a>
   <a href="https://www.aircrack-ng.org/" title="Aircrack-ng"><img src="https://www.kali.org/tools/aircrack-ng/images/aircrack-ng-logo.svg" height="40" alt="Aircrack-ng" /></a>
@@ -344,11 +344,11 @@ Every icon is a link — click any logo to open the official site, docs or downl
 
 <p align="left">
   <a href="https://github.com/volatilityfoundation/volatility3" title="Volatility"><img src="https://github.com/volatilityfoundation.png?size=64" height="40" alt="Volatility" /></a>
-  <a href="https://github.com/VirusTotal/yara" title="YARA"><img src="https://img.shields.io/badge/YARA-2f6f4e?style=flat-square&labelColor=0e1116" alt="YARA" /></a>
+  <a href="https://github.com/VirusTotal/yara" title="YARA"><img src="https://www.kali.org/tools/yara/images/yara-logo.svg" height="40" alt="YARA" /></a>
   <a href="https://github.com/SigmaHQ/sigma" title="Sigma rules"><img src="https://img.shields.io/badge/Sigma-2f6f4e?style=flat-square&labelColor=0e1116" alt="Sigma rules" /></a>
   <a href="https://github.com/mandiant/capa" title="capa"><img src="https://img.shields.io/badge/capa-b23a3a?style=flat-square&labelColor=0e1116" alt="capa" /></a>
   <a href="https://github.com/mandiant/flare-floss" title="FLOSS"><img src="https://img.shields.io/badge/FLOSS-b23a3a?style=flat-square&labelColor=0e1116" alt="FLOSS" /></a>
-  <a href="https://x64dbg.com/" title="x64dbg"><img src="https://img.shields.io/badge/x64dbg-c96f3f?style=flat-square&labelColor=0e1116" alt="x64dbg" /></a>
+  <a href="https://x64dbg.com/" title="x64dbg"><img src="https://raw.githubusercontent.com/x64dbg/x64dbg/development/src/bug.ico" height="40" alt="x64dbg" /></a>
   <a href="https://github.com/dnSpy/dnSpy" title="dnSpy"><img src="https://raw.githubusercontent.com/dnSpy/dnSpy/master/dnSpy/dnSpy/Images/dnSpy.ico" height="40" alt="dnSpy" /></a>
   <a href="https://ghidra-sre.org/" title="Ghidra"><img src="https://raw.githubusercontent.com/NationalSecurityAgency/ghidra/master/Ghidra/Framework/Gui/src/main/resources/images/GhidraIcon64.png" height="40" alt="Ghidra" /></a>
   <a href="https://rada.re/" title="Radare2"><img src="https://raw.githubusercontent.com/radareorg/radare2/master/doc/images/r2white.png" height="40" alt="Radare2" /></a>
@@ -359,7 +359,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
   <a href="https://bazaar.abuse.ch/" title="MalwareBazaar"><img src="https://img.shields.io/badge/MalwareBazaar-2f6f4e?style=flat-square&labelColor=0e1116" alt="MalwareBazaar" /></a>
   <a href="https://remnux.org/" title="REMnux"><img src="https://github.com/REMnux.png?size=64" height="40" alt="REMnux" /></a>
   <a href="https://github.com/mandiant/flare-vm" title="FLARE VM"><img src="https://img.shields.io/badge/FLARE_VM-5391fe?style=flat-square&labelColor=0e1116" alt="FLARE VM" /></a>
-  <a href="https://www.autopsy.com/" title="Autopsy"><img src="https://img.shields.io/badge/Autopsy-5c6bc0?style=flat-square&labelColor=0e1116" alt="Autopsy" /></a>
+  <a href="https://www.autopsy.com/" title="Autopsy"><img src="https://www.kali.org/tools/autopsy/images/autopsy-logo.svg" height="40" alt="Autopsy" /></a>
   <a href="https://gchq.github.io/CyberChef/" title="CyberChef"><img src="https://raw.githubusercontent.com/gchq/CyberChef/master/src/web/static/images/cyberchef-128x128.png" height="40" alt="CyberChef" /></a>
 </p>
 
