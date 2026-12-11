@@ -24,7 +24,7 @@
   <a href="https://www.linkedin.com/in/beamlak-sintayehu-a47b4b281/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&labelColor=0e1116&logo=linkedin&logoColor=ede8df" /></a>
   <a href="mailto:bmx310712@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20hello-e9a268?style=flat-square&labelColor=0e1116&logo=gmail&logoColor=ede8df" /></a>
   <a href="https://github.com/Mr-Nobody-Anonymous"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&labelColor=0e1116&logo=github&logoColor=ede8df" /></a>
-  <a href="https://huggingface.co/mr-nobody-137"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-Follow-ffd21e?style=flat-square&labelColor=0e1116&logo=huggingface&logoColor=ffd21e" /></a>
+  <a href="https://huggingface.co/Mr-Nobody-Anonymous"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-Follow-ffd21e?style=flat-square&labelColor=0e1116&logo=huggingface&logoColor=ffd21e" /></a>
 </p>
 
 <p align="center">
@@ -498,7 +498,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
 <p align="left">
   <a href="https://www.linkedin.com/in/beamlak-sintayehu-a47b4b281/"><img src="https://img.shields.io/badge/LinkedIn-Beamlak%20Sintayehu-0a66c2?style=flat-square&labelColor=0e1116&logo=linkedin&logoColor=ede8df" alt="LinkedIn" /></a>
   <a href="https://github.com/Mr-Nobody-Anonymous"><img src="https://img.shields.io/badge/GitHub-Mr--Nobody--Anonymous-181717?style=flat-square&labelColor=0e1116&logo=github&logoColor=ede8df" alt="GitHub" /></a>
-  <a href="https://huggingface.co/mr-nobody-137"><img src="https://img.shields.io/badge/Hugging%20Face-mr--nobody--137-ffd21e?style=flat-square&labelColor=0e1116&logo=huggingface&logoColor=ffd21e" alt="Hugging Face" /></a>
+  <a href="https://huggingface.co/Mr-Nobody-Anonymous"><img src="https://img.shields.io/badge/Hugging%20Face-Mr--Nobody--Anonymous-ffd21e?style=flat-square&labelColor=0e1116&logo=huggingface&logoColor=ffd21e" alt="Hugging Face" /></a>
   <a href="https://gitlab.com/bmx310712"><img src="https://img.shields.io/badge/GitLab-bmx310712-fc6d26?style=flat-square&labelColor=0e1116&logo=gitlab&logoColor=ede8df" alt="GitLab" /></a>
   <a href="mailto:bmx310712@gmail.com"><img src="https://img.shields.io/badge/Email-bmx310712%40gmail.com-e9a268?style=flat-square&labelColor=0e1116&logo=gmail&logoColor=ede8df" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Discord-mr.nobody.137-5865f2?style=flat-square&labelColor=0e1116&logo=discord&logoColor=ede8df" alt="Discord handle: mr.nobody.137" />
