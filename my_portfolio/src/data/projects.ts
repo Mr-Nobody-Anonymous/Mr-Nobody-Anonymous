@@ -260,9 +260,9 @@ export const PROJECTS: Project[] = [
   {
     id: 'ethio-cyberguard',
     name: 'ETHIO-CYBERGUARD',
-    codename: 'OP_NATIONAL_SOC',
-    description: 'AI-assisted threat detection and automated incident response for national cyber defence.',
-    longDescription: 'Co-engineered during the INSA 5th National Cyber Talent Camp on the Ethiopian National Cyber Range. Combines ML-assisted anomaly detection with an automated triage and response pipeline, verified continuously by GitHub Actions CI.',
+    codename: 'OP_SOC_PIPELINE',
+    description: 'AI-assisted threat detection and automated incident response pipeline.',
+    longDescription: 'Collaborative SecOps automation platform combining ML-assisted anomaly detection, STRIDE threat modeling, and automated triage with continuous GitHub Actions CI verification.',
     language: 'Python',
     category: 'security',
     githubUrl: 'https://github.com/AbeniYirgalem/ETHIO-CYBERGUARD',
@@ -276,7 +276,7 @@ export const PROJECTS: Project[] = [
       'CI verification on every commit'
     ],
     telemetryLogs: [
-      '[SOC] Range link established: ncrp.et',
+      '[SOC] Detection pipeline initialized',
       '[DETECT] Anomaly classifier loaded: 12 signal families',
       '[RESPONSE] Playbook arm — awaiting operator confirmation'
     ]

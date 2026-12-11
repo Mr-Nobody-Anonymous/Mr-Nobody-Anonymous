@@ -18,15 +18,6 @@ export const EXPERIENCE_TIMELINE: TimelineItemData[] = [
     status: 'CURRENT'
   },
   {
-    year: '2026',
-    tag: 'CYBERSECURITY ENGINEER · INSA 5TH CYBER TALENT CAMP · CTC-912-26 · 08/2026 — PRESENT',
-    title: 'National cyber range & automated incident response',
-    description:
-      'Selected for the Information Network Security Administration 5th National Cyber Talent Challenge on the Ethiopian National Cyber Range (ncrp.et), collaborating on national cyber defense systems. Co-engineered ETHIO-CYBERGUARD: AI-assisted threat detection and automated incident response with continuous CI verification, STRIDE threat modeling and automated triage.',
-    technologies: ['Threat Detection', 'STRIDE', 'Incident Response', 'AI SecOps'],
-    status: 'CURRENT'
-  },
-  {
     year: '2025',
     tag: 'COMPUTER VISION & FULL-STACK DEVELOPER · INDEPENDENT · 01/2025 — 12/2025',
     title: 'Computer vision & real-time video telemetry',

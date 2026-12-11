@@ -50,7 +50,7 @@ render smoke test, not just by intent.
 - [x] Badge rendering is now verified end-to-end from GitHub Actions (curl + body inspection) instead of guessed — the temporary probe workflow has been removed.
 
 ### Portfolio content — gaps found in the CV
-- [x] Journey timeline rewritten with the real roles instead of generic year labels: AI Security & Autonomous Systems Lead (01/2026–), INSA Cyber Talent Camp CTC-912-26 (08/2026–), Computer Vision & Full-Stack Developer (2025), Offensive Security Researcher (2023–24), IT Lab Technician & Peer Mentor (2022–24).
+- [x] Journey timeline rewritten with the real roles instead of generic year labels: AI Security & Autonomous Systems Lead (01/2026–), Computer Vision & Full-Stack Developer (2025), Offensive Security Researcher (2023–24), IT Lab Technician & Peer Mentor (2022–24).
 - [x] **Education** block added under the timeline: Addis Ababa University (EiABC, UGR/5194/17) and Adama High School (ESSLCE 492/600).
 - [x] Five projects that were missing from the site: ETHIO-CYBERGUARD, EVOLYX, MIRROR, PHANTOM and daily-git-digest.
 

@@ -112,9 +112,8 @@ story.append(Paragraph(
     f"{L('https://github.com/Mr-Nobody-Anonymous/Argus', 'Argus')} (real-time YOLO/OpenCV video analytics), "
     f"{L('https://github.com/Mr-Nobody-Anonymous/Cerberus', 'Cerberus')} (multi-vector vulnerability "
     "auditing), and "
-    f"{L('https://github.com/Mr-Nobody-Anonymous/ultrone', 'Ultrone')} (autonomous agent runtime). Selected "
-    f"participant in the {L('https://ctc.insa.gov.et/', 'INSA 5th National Cyber Talent Challenge')} "
-    "(CTC-912-26). Skilled in Python, TypeScript/React 19, C/C++, Go, Rust, Docker, Linux kernel hardening, "
+    f"{L('https://github.com/Mr-Nobody-Anonymous/ultrone', 'Ultrone')} (autonomous agent runtime). "
+    "Skilled in Python, TypeScript/React 19, C/C++, Go, Rust, Docker, Linux kernel hardening, "
     "and CI/CD security automation.", body))
 
 # ── Experience ──────────────────────────────────────────────────────────────
@@ -146,16 +145,6 @@ ROLES = [
      "12/2025 – Present",
      ["Conducted authorized penetration testing, malware analysis, and network security implementation "
       "engagements across web applications, Linux/network perimeters, and API surfaces."]),
-
-    ("Cybersecurity Engineer (Cohort CTC-912-26), <i>INSA 5th Cyber Talent Summer Camp</i>",
-     "08/2026 – Present",
-     ["Selected for the Information Network Security Administration (INSA) 5th National Cyber Talent "
-      f"Challenge on the Ethiopian National Cyber Range ({L('https://ncrp.et/player/invitations', 'ncrp.et')}), "
-      "collaborating on national cyber defense systems.",
-      "Co-engineered "
-      f"{L('https://github.com/AbeniYirgalem/ETHIO-CYBERGUARD', 'ETHIO-CYBERGUARD')}, an AI-assisted "
-      "cybersecurity threat detection and automated incident response platform with continuous GitHub "
-      "Actions CI verification, STRIDE threat modeling, and automated triage."]),
 
     ("Computer Vision &amp; Full-Stack Developer, <i>Independent AI &amp; Civic Tech Projects</i>",
      "01/2025 – 12/2025",
@@ -245,8 +234,8 @@ PROJECTS = [
      "Universal Agent Skills OS with 14,855+ skills across 251 domains &amp; 15 super-domains, SHA lockfile "
      "integrity, SkillHub CLI, and 202-test CI suite."),
     (L("https://github.com/AbeniYirgalem/ETHIO-CYBERGUARD", "ETHIO-CYBERGUARD"), "Python, AI SecOps",
-     "AI-assisted cybersecurity threat detection and automated incident response platform built during the "
-     "INSA 5th Cyber Talent Camp (CTC-912-26)."),
+     "AI-assisted cybersecurity threat detection and automated incident response platform with STRIDE "
+     "threat modeling and GitHub Actions CI verification."),
     (L(f"{GH}/Argus", "Argus (SentinelSight)"), "Python, OpenCV, YOLO",
      "Real-time video analytics platform separating stream ingestion from PyTorch/YOLO inference via async "
      "queues with webhook telemetry alerts."),
@@ -304,8 +293,8 @@ story += bullets([
     "Studies (ID: UGR/5194/17), Addis Ababa, Ethiopia (2024 – Present).",
     "<b>Adama High School</b>: Ethiopian Secondary School Leaving Certificate (ESSLCE: <b>492/600</b> — "
     "Chemistry 92, Mathematics 91, Biology 88, Physics 77, SAT 77), Adama, Ethiopia (Graduated 2024).",
-    "<b>INSA 5th National Cyber Talent Summer Camp &amp; TCM Security Academy</b>: National Cyber Range "
-    "Practitioner (Cohort CTC-912-26); pursuing PNPT, PAPA (Practical AI Pentest Associate), PJPT, and PSAA "
+    "<b>TCM Security Academy &amp; Hands-on Labs</b>: Pursuing PNPT, PAPA (Practical AI Pentest Associate), "
+    "PJPT, and PSAA "
     f"tracks; Active on {L('https://tryhackme.com/p/Mr.nobody.', 'TryHackMe (Mr.nobody.)')} &amp; "
     f"{L('https://app.hackthebox.com/users/2355243', 'HackTheBox (#2355243)')}.",
     f"<b>Verified Certifications (2026 — {L('https://www.linkedin.com/in/beamlak-sintayehu-a47b4b281/details/certifications/', 'LinkedIn')}, "
