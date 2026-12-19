@@ -40,6 +40,158 @@ export interface LabProfile {
 
 export const CERTIFICATIONS: Certification[] = [
   {
+    id: 'ibm-networking-storage',
+    title: 'Networking and Storage Essentials',
+    issuer: 'IBM · edX',
+    year: '2026',
+    credentialUrl: 'https://courses.edx.org/certificates/6e7b2fb6280b49f1b8b7e2483c9e904b',
+    skills: ['Computer networking', 'Storage systems', 'Infrastructure']
+  },
+  {
+    id: 'ibm-cloud-computing',
+    title: 'Introduction to Cloud Computing',
+    issuer: 'IBM · edX',
+    year: '2026',
+    credentialUrl: 'https://courses.edx.org/certificates/86acd35210dd4ad1ade1d2655bd671a2',
+    skills: ['Cloud computing', 'Virtualization', 'Cloud architecture']
+  },
+  {
+    id: 'edx-applied-local-llms',
+    title: 'Applied Local Large Language Models',
+    issuer: 'AI · edX',
+    year: '2026',
+    credentialUrl: 'https://courses.edx.org/certificates/3e1b07f55db04f8ca1d28087869ed9ad',
+    skills: ['Local LLMs', 'Model deployment', 'Applied AI']
+  },
+  {
+    id: 'edx-small-language-models',
+    title: 'Small Language Models',
+    issuer: 'AI · edX',
+    year: '2026',
+    credentialUrl: 'https://courses.edx.org/certificates/f08ec4e89e714fefaa60a4618821abd3',
+    skills: ['Small language models', 'Efficiency', 'Edge AI']
+  },
+  {
+    id: 'ibm-foundations-of-ai-cert',
+    title: 'Foundations of AI (Professional Certificate)',
+    issuer: 'IBM · edX',
+    year: '2026',
+    credentialUrl: 'https://credentials.edx.org/credentials/13146d6a7afa442481679017eb1b5ec3/',
+    skills: ['Artificial intelligence', 'Generative AI', 'Prompt engineering']
+  },
+  {
+    id: 'harvardx-leading-remote-cert',
+    title: 'Leading in a Remote Environment (Professional Certificate)',
+    issuer: 'HarvardX · edX',
+    year: '2026',
+    credentialUrl: 'https://credentials.edx.org/credentials/015d1d42c2744b2798029c8dd089e982/',
+    skills: ['Technical leadership', 'Remote operations']
+  },
+  {
+    id: 'claude-tool-use-api',
+    title: 'Tool use with the Messages API',
+    issuer: 'Claude Academy · Anthropic',
+    year: '2026',
+    credentialUrl: 'https://academy.claude.com/verify/cbf7c5ed13043d5088413dfb1a69d292',
+    skills: ['AI agents', 'Messages API', 'Tool calling']
+  },
+  {
+    id: 'claude-ai-capabilities',
+    title: 'AI capabilities and limitations',
+    issuer: 'Claude Academy · Anthropic',
+    year: '2026',
+    credentialUrl: 'https://academy.claude.com/verify/dc0d5de3dfdddfca1a60e1847ae0ecbf',
+    skills: ['AI evaluation', 'Model safety']
+  },
+  {
+    id: 'claude-ai-fluency-foundations',
+    title: 'AI Fluency: Framework and foundations',
+    issuer: 'Claude Academy · Anthropic',
+    year: '2026',
+    credentialUrl: 'https://academy.claude.com/verify/651230a51a694744cfbeb181b64d59b2',
+    skills: ['AI workflows', 'Applied AI']
+  },
+  {
+    id: 'claude-human-agent-teams',
+    title: 'Building effective human-agent teams (beta)',
+    issuer: 'Claude Academy · Anthropic',
+    year: '2026',
+    credentialUrl: 'https://academy.claude.com/verify/a2bbda29092f229a442b8d2bba963e16',
+    skills: ['AI agents', 'Multi-agent orchestration']
+  },
+  {
+    id: 'claude-intro-evals',
+    title: 'Introduction to evals',
+    issuer: 'Claude Academy · Anthropic',
+    year: '2026',
+    credentialUrl: 'https://academy.claude.com/verify/ed7063977b4f0d2fd468b44cb3395503',
+    skills: ['LLM evaluation', 'Testing']
+  },
+  {
+    id: 'claude-enterprise-rollout',
+    title: 'Deploying Claude Enterprise with confidence',
+    issuer: 'Claude Academy · Anthropic',
+    year: '2026',
+    credentialUrl: 'https://academy.claude.com/verify/18705c85f1a5bd35e01b7f48de5e8857',
+    skills: ['Enterprise AI', 'Governance']
+  },
+  {
+    id: 'claude-intro-mcp',
+    title: 'Introduction to Model Context Protocol',
+    issuer: 'Claude Academy · Anthropic',
+    year: '2026',
+    credentialUrl: 'https://academy.claude.com/verify/4202f98fc10882732c35be3e0c82e7b6',
+    skills: ['Model Context Protocol (MCP)', 'Tool integration']
+  },
+  {
+    id: 'claude-advanced-mcp',
+    title: 'Model Context Protocol: Advanced topics',
+    issuer: 'Claude Academy · Anthropic',
+    year: '2026',
+    credentialUrl: 'https://academy.claude.com/verify/de8dfdc5b13ba8152cf10b2f58d01b72',
+    skills: ['Model Context Protocol (MCP)', 'Agent architecture']
+  },
+  {
+    id: 'claude-ai-fluency-builders',
+    title: 'AI Fluency for builders',
+    issuer: 'Claude Academy · Anthropic',
+    year: '2026',
+    credentialUrl: 'https://academy.claude.com/verify/39988e8831e32cb0258ab0ec8b3084f3',
+    skills: ['AI engineering', 'Prompt engineering']
+  },
+  {
+    id: 'claude-code-in-action',
+    title: 'Claude Code in action',
+    issuer: 'Claude Academy · Anthropic',
+    year: '2026',
+    credentialUrl: 'https://academy.claude.com/verify/a0177f0b05a8fbf344e703837a7ba7e7',
+    skills: ['Claude Code', 'AI agents', 'Developer tooling']
+  },
+  {
+    id: 'claude-platform-101',
+    title: 'Claude Platform 101',
+    issuer: 'Claude Academy · Anthropic',
+    year: '2026',
+    credentialUrl: 'https://academy.claude.com/verify/a446ba7e2d58801c7cc8770cbefe827b',
+    skills: ['Claude API', 'Platform engineering']
+  },
+  {
+    id: 'claude-intro-tag',
+    title: 'Introduction to Claude Tag',
+    issuer: 'Claude Academy · Anthropic',
+    year: '2026',
+    credentialUrl: 'https://academy.claude.com/verify/b228e4b4b86dbaca4aa046156d267bcb',
+    skills: ['Claude', 'Workspace workflows']
+  },
+  {
+    id: 'claude-intro-cowork',
+    title: 'Introduction to Claude Cowork',
+    issuer: 'Claude Academy · Anthropic',
+    year: '2026',
+    credentialUrl: 'https://academy.claude.com/verify/159894de8d9478ef6debba16b389174e',
+    skills: ['Claude', 'Collaboration workflows']
+  },
+  {
     id: 'ai-intro-genai-nov',
     title: 'Introduction to Generative AI',
     issuer: 'AI · edX',
@@ -170,7 +322,7 @@ export const CERTIFICATIONS: Certification[] = [
 ];
 
 export const LINKEDIN_CREDENTIALS_URL =
-  'https://www.linkedin.com/in/beamlak-sintayehu-a47b4b281/details/certifications/';
+  'https://www.linkedin.com/in/beamlak-sintayehu-abebe-a47b4b281/details/certifications/';
 
 export const LAB_PROFILES: LabProfile[] = [
   {

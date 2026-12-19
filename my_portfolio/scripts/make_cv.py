@@ -36,8 +36,8 @@ FRAME_W = A4[0] - 2 * M
 
 doc = BaseDocTemplate(
     OUT, pagesize=A4, leftMargin=M, rightMargin=M, topMargin=12 * mm, bottomMargin=12 * mm,
-    title="Beamlak Sintayehu — Curriculum Vitae",
-    author="Beamlak Sintayehu",
+    title="Beamlak Sintayehu Abebe — Curriculum Vitae",
+    author="Beamlak Sintayehu Abebe",
     subject="Cybersecurity · Autonomous AI & Full-Stack Developer",
 )
 
@@ -82,7 +82,7 @@ def bullets(items):
 
 
 # ── Header ──────────────────────────────────────────────────────────────────
-story.append(Paragraph("Beamlak Sintayehu", name))
+story.append(Paragraph("Beamlak Sintayehu Abebe", name))
 story.append(Paragraph("Cybersecurity Engineer&nbsp; | &nbsp;Autonomous AI &amp; Full-Stack Developer",
                        tagline))
 story.append(Paragraph(
@@ -91,7 +91,7 @@ story.append(Paragraph(
     f"{L('https://mr-nobody-anonymous.github.io/Mr-Nobody-Anonymous/', 'mr-nobody-anonymous.github.io')}",
     contact))
 story.append(Paragraph(
-    f"<b>in</b> {L('https://www.linkedin.com/in/beamlak-sintayehu-a47b4b281/', 'in/beamlak-sintayehu-a47b4b281')}"
+    f"<b>in</b> {L('https://www.linkedin.com/in/beamlak-sintayehu-abebe-a47b4b281/', 'in/beamlak-sintayehu-abebe-a47b4b281')}"
     f" &nbsp;•&nbsp; <b>GitHub</b> {L('https://github.com/Mr-Nobody-Anonymous', 'github.com/Mr-Nobody-Anonymous')}"
     f" &nbsp;•&nbsp; <b>GitLab</b> {L('https://gitlab.com/bmx310712', 'gitlab.com/bmx310712')}",
     contact))
@@ -140,11 +140,6 @@ ROLES = [
       f"{L('https://github.com/Mr-Nobody-Anonymous/phantom', 'Project PHANTOM')} (causal failure "
       f"minimization for Raft microservices), and {L('https://github.com/Mr-Nobody-Anonymous/PvsNP', 'PvsNP')} "
       "(Lean 4 formalization &amp; complexity experiments)."]),
-
-    ("Penetration Tester (Self-Employed), <i>Upwork</i>",
-     "12/2025 – Present",
-     ["Conducted authorized penetration testing, malware analysis, and network security implementation "
-      "engagements across web applications, Linux/network perimeters, and API surfaces."]),
 
     ("Computer Vision &amp; Full-Stack Developer, <i>Independent AI &amp; Civic Tech Projects</i>",
      "01/2025 – 12/2025",
@@ -297,13 +292,20 @@ story += bullets([
     "PJPT, and PSAA "
     f"tracks; Active on {L('https://tryhackme.com/p/Mr.nobody.', 'TryHackMe (Mr.nobody.)')} &amp; "
     f"{L('https://app.hackthebox.com/users/2355243', 'HackTheBox (#2355243)')}.",
-    f"<b>Verified Certifications (2026 — {L('https://www.linkedin.com/in/beamlak-sintayehu-a47b4b281/details/certifications/', 'LinkedIn')}, "
+    f"<b>Verified Certifications (2026 — {L('https://www.linkedin.com/in/beamlak-sintayehu-abebe-a47b4b281/details/certifications/', 'LinkedIn')}, "
     f"{L('https://profile.edx.org/u/mr_959', 'edX')})</b>: "
-    f"Anthropic Claude Academy ({L('https://academy.claude.com/verify/1bee622df7ba6b1c62c37efc304ab429', 'Claude Code 101')}, "
-    f"{L('https://academy.claude.com/verify/7fad98f6f41c208e1639f36f57691fcf', 'Claude 101')}); "
-    "IBM/edX (AI for Everyone, Intro to Generative AI, Intro to Prompt Engineering, Python Basics for Data Science, "
-    "Cybersecurity Basics, Beginners Guide to Cybersecurity, Hardware &amp; OS, Technical Support Basics); "
-    "HarvardX/NYIF (Exercising Leadership, Remote Work Revolution, Reporting Firm Resources).",
+    f"Professional Certificates in {L('https://credentials.edx.org/credentials/13146d6a7afa442481679017eb1b5ec3/', 'Foundations of AI (IBM)')} &amp; "
+    f"{L('https://credentials.edx.org/credentials/015d1d42c2744b2798029c8dd089e982/', 'Leading in a Remote Environment (HarvardX)')}; "
+    f"Anthropic Claude Academy (15 verified badges: {L('https://academy.claude.com/verify/4202f98fc10882732c35be3e0c82e7b6', 'MCP Intro')} &amp; "
+    f"{L('https://academy.claude.com/verify/de8dfdc5b13ba8152cf10b2f58d01b72', 'MCP Advanced')}, "
+    f"{L('https://academy.claude.com/verify/cbf7c5ed13043d5088413dfb1a69d292', 'Messages API Tool Use')}, "
+    f"{L('https://academy.claude.com/verify/ed7063977b4f0d2fd468b44cb3395503', 'Evals')}, "
+    f"{L('https://academy.claude.com/verify/a2bbda29092f229a442b8d2bba963e16', 'Human-Agent Teams')}, "
+    f"{L('https://academy.claude.com/verify/a0177f0b05a8fbf344e703837a7ba7e7', 'Claude Code in Action')}, "
+    "Claude Platform 101, AI Fluency for Builders, Claude Enterprise, Claude Code 101, Claude 101); "
+    "IBM/edX (Networking &amp; Storage Essentials, Intro to Cloud Computing, Cybersecurity Basics, Beginners Guide to Cybersecurity, "
+    "Hardware &amp; OS, Python Basics for Data Science, Intro to Generative AI, Prompt Engineering, AI for Everyone, Tech Support Basics); "
+    "edX/HarvardX/NYIF (Applied Local LLMs, Small Language Models, Exercising Leadership, Remote Work Revolution, Reporting Firm Resources).",
 ])
 
 

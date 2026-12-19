@@ -21,7 +21,7 @@
 <p align="center">
   <a href="https://mr-nobody-anonymous.github.io/Mr-Nobody-Anonymous/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-Visit%20the%20site-e9a268?style=flat-square&labelColor=0e1116&logo=googlechrome&logoColor=e9a268" /></a>
   <a href="https://mr-nobody-anonymous.github.io/Mr-Nobody-Anonymous/cv.pdf" download><img alt="Download CV" src="https://img.shields.io/badge/CV-Download%20PDF-0e1116?style=flat-square&labelColor=0e1116&logo=readdotcv&logoColor=e9a268" /></a>
-  <a href="https://www.linkedin.com/in/beamlak-sintayehu-a47b4b281/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&labelColor=0e1116&logo=linkedin&logoColor=ede8df" /></a>
+  <a href="https://www.linkedin.com/in/beamlak-sintayehu-abebe-a47b4b281/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&labelColor=0e1116&logo=linkedin&logoColor=ede8df" /></a>
   <a href="mailto:bmx310712@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20hello-e9a268?style=flat-square&labelColor=0e1116&logo=gmail&logoColor=ede8df" /></a>
   <a href="https://github.com/Mr-Nobody-Anonymous"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&labelColor=0e1116&logo=github&logoColor=ede8df" /></a>
   <a href="https://huggingface.co/Mr-Nobody-Anonymous"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-Follow-ffd21e?style=flat-square&labelColor=0e1116&logo=huggingface&logoColor=ffd21e" /></a>
@@ -430,6 +430,25 @@ Every icon is a link — click any logo to open the official site, docs or downl
 
 | Credential | Issuer | Year | Verify |
 | :-- | :-- | :-- | :-- |
+| **Foundations of AI** — Professional Certificate | IBM · edX | 2026 | [Certificate](https://credentials.edx.org/credentials/13146d6a7afa442481679017eb1b5ec3/) |
+| **Leading in a Remote Environment** — Professional Certificate | HarvardX · edX | 2026 | [Certificate](https://credentials.edx.org/credentials/015d1d42c2744b2798029c8dd089e982/) |
+| **Networking and Storage Essentials** | IBM · edX | 2026 | [Certificate](https://courses.edx.org/certificates/6e7b2fb6280b49f1b8b7e2483c9e904b) |
+| **Introduction to Cloud Computing** | IBM · edX | 2026 | [Certificate](https://courses.edx.org/certificates/86acd35210dd4ad1ade1d2655bd671a2) |
+| **Applied Local Large Language Models** | AI · edX | 2026 | [Certificate](https://courses.edx.org/certificates/3e1b07f55db04f8ca1d28087869ed9ad) |
+| **Small Language Models** | AI · edX | 2026 | [Certificate](https://courses.edx.org/certificates/f08ec4e89e714fefaa60a4618821abd3) |
+| **Tool use with the Messages API** — completion badge | Claude Academy · Anthropic | 2026 | [Badge](https://academy.claude.com/verify/cbf7c5ed13043d5088413dfb1a69d292) |
+| **Building effective human-agent teams (beta)** — completion badge | Claude Academy · Anthropic | 2026 | [Badge](https://academy.claude.com/verify/a2bbda29092f229a442b8d2bba963e16) |
+| **Introduction to evals** — completion badge | Claude Academy · Anthropic | 2026 | [Badge](https://academy.claude.com/verify/ed7063977b4f0d2fd468b44cb3395503) |
+| **Introduction to Model Context Protocol** — completion badge | Claude Academy · Anthropic | 2026 | [Badge](https://academy.claude.com/verify/4202f98fc10882732c35be3e0c82e7b6) |
+| **Model Context Protocol: Advanced topics** — completion badge | Claude Academy · Anthropic | 2026 | [Badge](https://academy.claude.com/verify/de8dfdc5b13ba8152cf10b2f58d01b72) |
+| **Claude Code in action** — completion badge | Claude Academy · Anthropic | 2026 | [Badge](https://academy.claude.com/verify/a0177f0b05a8fbf344e703837a7ba7e7) |
+| **AI Fluency for builders** — completion badge | Claude Academy · Anthropic | 2026 | [Badge](https://academy.claude.com/verify/39988e8831e32cb0258ab0ec8b3084f3) |
+| **Claude Platform 101** — completion badge | Claude Academy · Anthropic | 2026 | [Badge](https://academy.claude.com/verify/a446ba7e2d58801c7cc8770cbefe827b) |
+| **Deploying Claude Enterprise with confidence** — completion badge | Claude Academy · Anthropic | 2026 | [Badge](https://academy.claude.com/verify/18705c85f1a5bd35e01b7f48de5e8857) |
+| **AI capabilities and limitations** — completion badge | Claude Academy · Anthropic | 2026 | [Badge](https://academy.claude.com/verify/dc0d5de3dfdddfca1a60e1847ae0ecbf) |
+| **AI Fluency: Framework and foundations** — completion badge | Claude Academy · Anthropic | 2026 | [Badge](https://academy.claude.com/verify/651230a51a694744cfbeb181b64d59b2) |
+| **Introduction to Claude Tag** — completion badge | Claude Academy · Anthropic | 2026 | [Badge](https://academy.claude.com/verify/b228e4b4b86dbaca4aa046156d267bcb) |
+| **Introduction to Claude Cowork** — completion badge | Claude Academy · Anthropic | 2026 | [Badge](https://academy.claude.com/verify/159894de8d9478ef6debba16b389174e) |
 | **Claude Code 101** — completion badge | Claude Academy · Anthropic | 2026 | [Badge](https://academy.claude.com/verify/1bee622df7ba6b1c62c37efc304ab429) |
 | **Claude 101** — completion badge | Claude Academy · Anthropic | 2026 | [Badge](https://academy.claude.com/verify/7fad98f6f41c208e1639f36f57691fcf) |
 | **Introduction to Generative AI** | AI · edX | 2026 | [Certificate](https://courses.edx.org/certificates/3444672a430a4b439840c9d8359285d2) |
@@ -444,7 +463,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
 | **Exercising Leadership: Foundational Principles** | HarvardX · edX | 2026 | [Certificate](https://courses.edx.org/certificates/f74d97cc9e734d4b8bfd4c8a7f2f298f) |
 | **Remote Work Revolution for Everyone** | HarvardX · edX | 2026 | [Certificate](https://courses.edx.org/certificates/9e2676c5afed4a22b71fb630c5eb1521) |
 | **Reporting Firm Resources, Obligations and Performance** | NYIF · edX | 2026 | [Certificate](https://courses.edx.org/certificates/17d9a587a06740b6801cb2f134ac2ef3) |
-| **Full certification list (18+ credentials & badges)** | LinkedIn | — | [View credentials](https://www.linkedin.com/in/beamlak-sintayehu-a47b4b281/details/certifications/) |
+| **Full certification list (37+ credentials & badges)** | LinkedIn | — | [View credentials](https://www.linkedin.com/in/beamlak-sintayehu-abebe-a47b4b281/details/certifications/) |
 
 ### Hands-on practice
 
@@ -496,7 +515,7 @@ Every icon is a link — click any logo to open the official site, docs or downl
 ## Connect
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/beamlak-sintayehu-a47b4b281/"><img src="https://img.shields.io/badge/LinkedIn-Beamlak%20Sintayehu-0a66c2?style=flat-square&labelColor=0e1116&logo=linkedin&logoColor=ede8df" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/beamlak-sintayehu-abebe-a47b4b281/"><img src="https://img.shields.io/badge/LinkedIn-Beamlak%20Sintayehu%20Abebe-0a66c2?style=flat-square&labelColor=0e1116&logo=linkedin&logoColor=ede8df" alt="LinkedIn" /></a>
   <a href="https://github.com/Mr-Nobody-Anonymous"><img src="https://img.shields.io/badge/GitHub-Mr--Nobody--Anonymous-181717?style=flat-square&labelColor=0e1116&logo=github&logoColor=ede8df" alt="GitHub" /></a>
   <a href="https://huggingface.co/Mr-Nobody-Anonymous"><img src="https://img.shields.io/badge/Hugging%20Face-Mr--Nobody--Anonymous-ffd21e?style=flat-square&labelColor=0e1116&logo=huggingface&logoColor=ffd21e" alt="Hugging Face" /></a>
   <a href="https://gitlab.com/bmx310712"><img src="https://img.shields.io/badge/GitLab-bmx310712-fc6d26?style=flat-square&labelColor=0e1116&logo=gitlab&logoColor=ede8df" alt="GitLab" /></a>
