@@ -42,7 +42,7 @@ const filters: { id: 'all' | ProjectCategory; label: string }[] = [
 
 function Brand({ footer = false }: { footer?: boolean }) {
   return (
-    <a href="#home" className={`brand ${footer ? 'brand-footer' : ''}`} aria-label="Beamlak Sintayehu, back to top">
+    <a href="#home" className={`brand ${footer ? 'brand-footer' : ''}`} aria-label="Beamlak Sintayehu Abebe, back to top">
       <svg className="brand-mark" width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
         <path d="M10 3H3v7M22 3h7v7M29 22v7h-7M10 29H3v-7" stroke="currentColor" strokeWidth="1.4" />
         <path d="M10 23V9l12 14V9" stroke="currentColor" strokeWidth="2.2" />
@@ -273,7 +273,7 @@ export default function AstraApp() {
                 <motion.p className="hero-eyebrow" initial={motionEnabled ? { opacity: 0, y: 10 } : false} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.15 }}>
                   <span />NOT EVERYONE NEEDS TO KNOW YOUR NAME.
                 </motion.p>
-                <h1 id="hero-title" aria-label="Beamlak Sintayehu.">
+                <h1 id="hero-title" aria-label="Beamlak Sintayehu Abebe.">
                   <span className="title-line"><motion.span initial={motionEnabled ? { y: '110%' } : false} animate={{ y: 0 }} transition={{ duration: 0.9, delay: 0.18, ease: [0.22, 1, 0.36, 1] }}>BEAMLAK</motion.span></span>
                   <span className="title-line"><motion.span initial={motionEnabled ? { y: '110%' } : false} animate={{ y: 0 }} transition={{ duration: 0.95, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}>SINTAYEHU<span className="accent">.</span></motion.span></span>
                 </h1>

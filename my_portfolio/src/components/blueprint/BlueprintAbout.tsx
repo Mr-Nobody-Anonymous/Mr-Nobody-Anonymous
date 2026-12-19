@@ -104,7 +104,7 @@ export const BlueprintAbout: React.FC = () => {
             <div className="about-card-id">
               <span className="about-monogram" aria-hidden="true">BS</span>
               <div>
-                <p className="about-card-name">Beamlak Sintayehu</p>
+                <p className="about-card-name">Beamlak Sintayehu Abebe</p>
                 <p className="about-card-alias">mr. nobody — security research</p>
               </div>
             </div>

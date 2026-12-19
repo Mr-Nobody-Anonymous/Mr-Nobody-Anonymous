@@ -108,7 +108,7 @@ export const BlueprintNavbar: React.FC<BlueprintNavbarProps> = ({ soundEnabled, 
               <span />
             </span>
             <span className="nav-brand-name">
-              Beamlak Sintayehu
+              Beamlak Sintayehu Abebe
               <span className="nav-brand-sub">Cybersecurity · Applied AI</span>
             </span>
           </button>

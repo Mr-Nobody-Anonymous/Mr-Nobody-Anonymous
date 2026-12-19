@@ -35,7 +35,7 @@ export const BlueprintFooter: React.FC = () => {
         <div className="footer-brand">
           <span className="footer-mark" aria-hidden="true">BS</span>
           <div>
-            <p className="footer-name">Beamlak Sintayehu</p>
+            <p className="footer-name">Beamlak Sintayehu Abebe</p>
             <p className="footer-role">Cybersecurity practitioner · Applied AI</p>
           </div>
         </div>
@@ -64,7 +64,7 @@ export const BlueprintFooter: React.FC = () => {
 
       <div className="shell footer-columns">
         <p className="footer-copy">
-          © {year} Beamlak Sintayehu. Built with React, TypeScript and a healthy
+          © {year} Beamlak Sintayehu Abebe. Built with React, TypeScript and a healthy
           distrust of defaults.
         </p>
         <p className="footer-note">

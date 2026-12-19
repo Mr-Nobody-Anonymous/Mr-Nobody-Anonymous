@@ -113,7 +113,7 @@ export const CinematicContact: React.FC = () => {
             marginBottom: '3rem'
           }}
         >
-          Ready to connect with Beamlak Sintayehu?
+          Ready to connect with Beamlak Sintayehu Abebe?
         </motion.p>
 
         {/* Interactive Magnetic Button: INITIATE CONTACT -> INITIALIZING -> CONNECTION ESTABLISHED */}

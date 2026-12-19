@@ -1,5 +1,5 @@
 <!--
-  Profile README — Beamlak Sintayehu (@Mr-Nobody-Anonymous)
+  Profile README — Beamlak Sintayehu Abebe (@Mr-Nobody-Anonymous)
   Structure: Hero → About → What I do → Skills → Toolbox → Certifications
              → GitHub stats → Connect
   Featured repositories are intentionally not duplicated here — GitHub already
@@ -12,7 +12,7 @@
   <a href="https://mr-nobody-anonymous.github.io/Mr-Nobody-Anonymous/">
     <img
       src="assets/profile-banner.svg"
-      alt="Beamlak Sintayehu — Cybersecurity · Offensive Security · Applied AI. Building secure systems, and studying how they break."
+      alt="Beamlak Sintayehu Abebe — Cybersecurity · Offensive Security · Applied AI. Building secure systems, and studying how they break."
       width="100%"
     />
   </a>

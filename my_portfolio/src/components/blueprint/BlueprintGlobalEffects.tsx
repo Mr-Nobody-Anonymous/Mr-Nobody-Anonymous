@@ -29,7 +29,7 @@ export const BlueprintGlobalEffects: React.FC<BlueprintGlobalEffectsProps> = ({ 
   ╚═╝  ╚═══╝ ╚═════╝ ╚═════╝  ╚═════╝ ╚═════╝    ╚═╝
 
   You opened the console. Curious people are welcome here.
-  — Beamlak Sintayehu
+  — Beamlak Sintayehu Abebe
 `,
       'color: #E9A268; font-family: monospace; font-size: 12px; line-height: 1.15;'
     );

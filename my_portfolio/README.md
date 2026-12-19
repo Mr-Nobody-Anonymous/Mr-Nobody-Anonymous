@@ -1,4 +1,4 @@
-# Beamlak Sintayehu — Portfolio
+# Beamlak Sintayehu Abebe — Portfolio
 
 > An editorial, security-noir portfolio for a cybersecurity practitioner and applied-AI engineer.
 > Built with **React 19**, **TypeScript**, **Vite 6** and **Motion**.
